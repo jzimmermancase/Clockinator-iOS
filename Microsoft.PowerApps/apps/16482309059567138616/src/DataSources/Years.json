@@ -1,0 +1,302 @@
+[
+  {
+    "CdsFCBContext": "{\"FileType\":true,\"ImageExternalStorage\":true}",
+    "EntitySetName": "case_years",
+    "IsHidden": false,
+    "IsSampleData": false,
+    "IsWritable": true,
+    "LogicalName": "case_year",
+    "MaxGetRowsCount": 500,
+    "Name": "Years",
+    "NativeCDSDataSourceInfoNameMapping": {
+      "case_abbreviation": "Abbreviation",
+      "case_attendancedays": "Attendance Days",
+      "case_case_esyroute_case_Year_case_year": "ESY Routes",
+      "case_case_year_case_district_CurrentYear": "Districts",
+      "case_case_year_case_file": "Student Files",
+      "case_case_year_case_iep_Year": "Plans",
+      "case_case_year_case_invoice": "CIS Invoices",
+      "case_case_year_case_service_Year": "CASE Services",
+      "case_case_year_case_worklog_Year": "Work Logs",
+      "case_case_year_case_year_last": "Years (case_case_year_case_year_last)",
+      "case_case_year_case_year_next": "Years (case_case_year_case_year_next)",
+      "case_Classroom_Year_case_year": "Classrooms",
+      "case_clock_Year_case_year": "Clocks",
+      "case_columbusday": "Columbus Day",
+      "case_dayafterthanksgiving": "Day After Thanksgiving",
+      "case_daybeforethanksgiving": "Day Before Thanksgiving",
+      "case_EmployeeFile_case_year_case_year": "Employee Files",
+      "case_ESYAdditionalSchool": "ESY Additional School",
+      "case_ESYAdminAsst1": "ESY Admin Asst 1",
+      "case_ESYAdminAsst2": "ESY Admin Asst 2",
+      "case_ESYAdministrator": "ESY Administrator",
+      "case_ESYAsstPrincipal": "ESY Asst Principal",
+      "case_ESYAttendance_Year_case_year": "ESY Attendance",
+      "case_ESYDay_Year_case_year": "ESY Days",
+      "case_ESYDistrict": "ESY District",
+      "case_esyelementarysession": "ESY Elementary Session",
+      "case_esyexcludefridays": "ESY Exclude Fridays",
+      "case_esyfirstday": "ESY First Day",
+      "case_esyidbadgeslink": "ESY ID Badges Link",
+      "case_esylastday": "ESY Last Day",
+      "case_ESYLeadNurse": "ESY Lead Nurse",
+      "case_ESYMainSchool": "ESY Main School",
+      "case_esymeettheteacher": "ESY Meet the Teacher",
+      "case_ESYNewsletter_Year_case_year": "ESY Newsletters",
+      "case_esypkearlysession": "ESY PK Early Session",
+      "case_esypklatesession": "ESY PK Late Session",
+      "case_ESYSfaff_ESYYear": "Users",
+      "case_esysplitpksessions": "ESY Split PK Sessions",
+      "case_ESYStaffAbsence_Year_case_year": "ESY Staff Absences",
+      "case_evaluationrate": "Evaluation Rate",
+      "case_evaluationrate_base": "Evaluation Rate (Base)",
+      "case_fallmileagerate": "Fall Mileage Rate",
+      "case_fallmileagerate_base": "Fall Mileage Rate (Base)",
+      "case_finalinvoicefilepath": "Final Invoice File Path",
+      "case_firstday": "First Day",
+      "case_fiscalyearday1": "Fiscal Year Day 1",
+      "case_fiscalyearlastday": "Fiscal Year Last Day",
+      "case_fmsystemrate": "FM System Rate",
+      "case_fmsystemrate_base": "FM System Rate (Base)",
+      "case_instituteday": "Institute Day",
+      "case_laborday": "Labor Day",
+      "case_lastday": "Last Day",
+      "case_LastYearId": "Last Year",
+      "case_lockpreinvoice": "Lock Pre-Bill Total",
+      "case_makethisthecurrentyear": "Make This the Current Year",
+      "case_martinlutherkingjrday": "Martin Luther King Jr Day",
+      "case_memorialday": "Memorial Day",
+      "case_name": "Name",
+      "case_newprojectionyearstartdate": "New Projection Year Start Date",
+      "case_NextYearId": "Next Year",
+      "case_NonAttendanceDay_Year_case_year": "Calendar Days",
+      "case_payment_case_year_case_year": "CIS Payments",
+      "case_perminuterate": "Per Minute Rate",
+      "case_perminuterate_base": "Per Minute Rate (Base)",
+      "case_perminuteratenoncis": "Per Minute Rate Non-CIS",
+      "case_perminuteratenoncis_base": "Per Minute Rate Non-CIS (Base)",
+      "case_perminuterateps": "Per Minute Rate PS",
+      "case_perminuterateps_base": "Per Minute Rate PS (Base)",
+      "case_prebillfilepath": "PreBill File Path",
+      "case_presidentsday": "President's Day",
+      "case_PurchasedService_Year_case_year": "Assignments",
+      "case_PurchasedService1_Year_case_year": "Purchased Services",
+      "case_schoolyear1stpay": "School-Year 1st Pay",
+      "case_springbreakday1": "Spring Break Day 1",
+      "case_springholiday": "Spring Holiday",
+      "case_springholiday2": "Spring Holiday 2",
+      "case_springholiday3": "Spring Holiday 3",
+      "case_springholiday4": "Spring Holiday 4",
+      "case_springholiday5": "Spring Holiday 5",
+      "case_springmileagerate": "Spring Mileage Rate",
+      "case_springmileagerate_base": "Spring Mileage Rate (Base)",
+      "case_syncwithprojectionyear": "Sync with Projection Year",
+      "case_thanksgiving": "Thanksgiving",
+      "case_totalnonattendancedays": "Total Non-Attendance Days",
+      "case_totalnonattendancedays_date": "Total Non-Attendance Days (Last Updated On)",
+      "case_totalnonattendancedays_state": "Total Non-Attendance Days (State)",
+      "case_veteransday": "Veteran's Day",
+      "case_winterbreakday1": "Winter Break Day 1",
+      "case_winterholiday10": "Winter Holiday 10",
+      "case_winterholiday2": "Winter Holiday 2",
+      "case_winterholiday3": "Winter Holiday 3",
+      "case_winterholiday4": "Winter Holiday 4",
+      "case_winterholiday5": "Winter Holiday 5",
+      "case_winterholiday6": "Winter Holiday 6",
+      "case_winterholiday7": "Winter Holiday 7",
+      "case_winterholiday8": "Winter Holiday 8",
+      "case_winterholiday9": "Winter Holiday 9",
+      "case_ycordrate": "Y Cord Rate",
+      "case_ycordrate_base": "Y Cord Rate (Base)",
+      "case_year_AsyncOperations": "System Jobs",
+      "case_year_BulkDeleteFailures": "Bulk Delete Failures",
+      "case_year_DuplicateBaseRecord": "Duplicate Records (case_year_DuplicateBaseRecord)",
+      "case_year_DuplicateMatchingRecord": "Duplicate Records (case_year_DuplicateMatchingRecord)",
+      "case_year_MailboxTrackingFolders": "Mailbox Auto Tracking Folders",
+      "case_year_PrincipalObjectAttributeAccesses": "Field Sharing",
+      "case_year_ProcessSession": "Process Sessions",
+      "case_year_SyncErrors": "Sync Errors",
+      "case_yearid": "Year",
+      "case_yearround1stpay": "Year-Round 1st Pay",
+      "createdby": "Created By",
+      "createdon": "Created On",
+      "createdonbehalfby": "Created By (Delegate)",
+      "exchangerate": "Exchange Rate",
+      "importsequencenumber": "Import Sequence Number",
+      "modifiedby": "Modified By",
+      "modifiedon": "Modified On",
+      "modifiedonbehalfby": "Modified By (Delegate)",
+      "organizationid": "Organization Id",
+      "overriddencreatedon": "Record Created On",
+      "processid": "Process Id",
+      "stageid": "(Deprecated) Stage Id",
+      "statecode": "Status",
+      "statuscode": "Status Reason",
+      "timezoneruleversionnumber": "Time Zone Rule Version Number",
+      "transactioncurrencyid": "Currency",
+      "traversedpath": "(Deprecated) Traversed Path",
+      "utcconversiontimezonecode": "UTC Conversion Time Zone Code",
+      "versionnumber": "Version Number"
+    },
+    "PreferredName": "Years",
+    "Type": "NativeCDSDataSourceInfo"
+  },
+  {
+    "DisplayName": "Years (Views)",
+    "Name": "_case_year_views",
+    "RelatedEntityName": "Years",
+    "TrimmedViewName": true,
+    "Type": "ViewInfo",
+    "ViewInfoNameMapping": {
+      "13ec1c6a-c3c2-4e29-9690-01b074094ea7": "Year Advanced Find View",
+      "29b5142d-19bb-4a55-9a5f-944ff4ef20f4": "Year Lookup View",
+      "3cb1e730-5e89-e911-a838-000d3a3157f7": "All Years - Holidays",
+      "7c7c8198-6271-4815-ad8a-4c0ba0ccc092": "Inactive Years",
+      "7f3f8554-5a89-e911-a838-000d3a3157f7": "All Years",
+      "ba139499-794a-47e1-81bf-451f585c0cad": "Year Associated View",
+      "d1eb99e7-aa1f-4253-9713-17fa3e25fa2a": "Active Years",
+      "f77bde78-1059-ec11-8f8f-000d3a5b69e0": "ESY Years"
+    }
+  },
+  {
+    "DisplayName": "ESY Exclude Fridays (Years)",
+    "Name": "case_case_year_esyexcludefridays",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esyexcludefridays",
+        "OptionSetReferenceEntityName": "Years"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_esyexcludefridays",
+    "RelatedEntityName": "Years",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Lock Pre-Bill Total (Years)",
+    "Name": "case_case_year_lockpreinvoice",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_lockpreinvoice",
+        "OptionSetReferenceEntityName": "Years"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_lockpreinvoice",
+    "RelatedEntityName": "Years",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Sync with Projection Year (Years)",
+    "Name": "case_case_year_syncwithprojectionyear",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_syncwithprojectionyear",
+        "OptionSetReferenceEntityName": "Years"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_syncwithprojectionyear",
+    "RelatedEntityName": "Years",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "ESY Split PK Sessions (Years)",
+    "Name": "case_year_case_esysplitpksessions",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esysplitpksessions",
+        "OptionSetReferenceEntityName": "Years"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_esysplitpksessions",
+    "RelatedEntityName": "Years",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Make This the Current Year (Years)",
+    "Name": "case_year_case_makethisthecurrentyear",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_makethisthecurrentyear",
+        "OptionSetReferenceEntityName": "Years"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_makethisthecurrentyear",
+    "RelatedEntityName": "Years",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Status (Years)",
+    "Name": "case_year_statecode",
+    "OptionSetInfoNameMapping": {
+      "0": "Active",
+      "1": "Inactive"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "statecode",
+        "OptionSetReferenceEntityName": "Years"
+      }
+    },
+    "OptionSetTypeKey": "StateType",
+    "RelatedColumnInvariantName": "statecode",
+    "RelatedEntityName": "Years",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Status Reason (Years)",
+    "Name": "case_year_statuscode",
+    "OptionSetInfoNameMapping": {
+      "1": "Current",
+      "132220001": "Projection",
+      "2": "Past"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "statuscode",
+        "OptionSetReferenceEntityName": "Years"
+      }
+    },
+    "OptionSetTypeKey": "StatusType",
+    "RelatedColumnInvariantName": "statuscode",
+    "RelatedEntityName": "Years",
+    "Type": "OptionSetInfo"
+  }
+]

@@ -1,0 +1,1019 @@
+[
+  {
+    "CdsFCBContext": "{\"FileType\":true,\"ImageExternalStorage\":true}",
+    "EntitySetName": "case_employeefiles",
+    "IsHidden": false,
+    "IsSampleData": false,
+    "IsWritable": true,
+    "LogicalName": "case_employeefile",
+    "MaxGetRowsCount": 500,
+    "Name": "Employee Files",
+    "NativeCDSDataSourceInfoNameMapping": {
+      "{Attachments}": "Attachments",
+      "case_basepay": "Annual Salary",
+      "case_basepay_base": "Base Pay (Base)",
+      "case_calendarletter": "Calendar Letter",
+      "case_calendarlettersent": "Calendar Letter Sent",
+      "case_case_equipment_PriorYearAssignee_case_emp": "Equipment (case_case_equipment_PriorYearAssignee_case_emp)",
+      "case_case_equipment_ProjectionAssignee_case_em": "Equipment (case_case_equipment_ProjectionAssignee_case_em)",
+      "case_case_purchasedservice_case_NextAssig": "Assignments (case_case_purchasedservice_case_NextAssig)",
+      "case_changefte": "Change FTE",
+      "case_changeposition": "Change Position",
+      "case_checkevalstatus": "Check Eval Status",
+      "case_clock_EmployeeFile_case_employeefile": "Clocks",
+      "case_Computer": "Computer",
+      "case_copyassignmentsintonextyear": "Copy Assignments Into Next Year",
+      "case_dateevaluated": "Date Evaluated",
+      "case_educationaladvancement1": "Educational Advancement",
+      "case_Employee": "Employee",
+      "case_Employee_CurrentEmployeeFile_case_Em": "Employees (case_Employee_CurrentEmployeeFile_case_Em)",
+      "case_employee_CurrentYearESYFile_case_employee": "Employees (case_employee_CurrentYearESYFile_case_employee)",
+      "case_employeefile_Annotations": "Notes (case_employeefile_Annotations)",
+      "case_employeefile_AsyncOperations": "System Jobs",
+      "case_employeefile_BulkDeleteFailures": "Bulk Delete Failures",
+      "case_employeefile_DuplicateBaseRecord": "Duplicate Records (case_employeefile_DuplicateBaseRecord)",
+      "case_employeefile_DuplicateMatchingRecord": "Duplicate Records (case_employeefile_DuplicateMatchingRecord)",
+      "case_employeefile_MailboxTrackingFolders": "Mailbox Auto Tracking Folders",
+      "case_EmployeeFile_NextYearEmployeeFile_ca": "Employee Files (case_EmployeeFile_NextYearEmployeeFile_ca)",
+      "case_employeefile_PrincipalObjectAttributeAccesses": "Field Sharing",
+      "case_EmployeeFile_PriorYearEmployeeFile_c": "Employee Files (case_EmployeeFile_PriorYearEmployeeFile_c)",
+      "case_employeefile_ProcessSession": "Process Sessions",
+      "case_employeefile_SharePointDocumentLocations": "Document Locations",
+      "case_employeefile_SyncErrors": "Sync Errors",
+      "case_employeefileid": "Employee File",
+      "case_employeetype": "Employee Type",
+      "case_employmentverificationmemo": "Employment Verification Memo",
+      "case_enableprojectionfile": "Enable Projection File",
+      "case_Equipment_CurrentAssignee_case_Emplo": "Equipment (case_Equipment_CurrentAssignee_case_Emplo)",
+      "case_esy": "ESY",
+      "case_esybuilding": "ESY Building",
+      "case_esyclassroompreference": "ESY Classroom Preference",
+      "case_esycontractsent": "ESY Contract Sent",
+      "case_esycontractsigned": "ESY Contract Signed",
+      "case_esygradepreference": "ESY Grade Preference",
+      "case_esyhiringstatus": "ESY Hiring Status",
+      "case_esyhourlyrate": "ESY Hourly Rate",
+      "case_esyhourlyrate_base": "ESY Hourly Rate (Base)",
+      "case_esyinterestdate": "ESY Interest Date",
+      "case_esyinterviewdate": "ESY Interview Date",
+      "case_esyonboarded": "ESY Onboarded",
+      "case_esyrate": "ESY Rate",
+      "case_esyrate_base": "ESY Rate (Base)",
+      "case_esyreferencecheck": "ESY Reference Check",
+      "case_esytechprovisioned": "ESY Tech Provisioned",
+      "case_EvaluatingDistrict": "Evaluating District",
+      "case_evaluationcycle": "Evaluation Cycle",
+      "case_evaluationgroup": "Evaluation Group",
+      "case_evaluationstatus": "Evaluation Status",
+      "case_fte": "FTE",
+      "case_fteassigned": "FTE Assigned",
+      "case_fteassigned_date": "FTE Assigned (Last Updated On)",
+      "case_fteassigned_state": "FTE Assigned (State)",
+      "case_GuestAgency1": "Guest Agency",
+      "case_hoursperday": "Hours Per Day",
+      "case_hourstonextlane": "Hours To Next Lane",
+      "case_imrfstartdate": "IMRF Start Date",
+      "case_imrftier": "IMRF Tier",
+      "case_insuranceeligible": "Insurance Eligible",
+      "case_internshipend": "Temporary Work End",
+      "case_internshipstart": "Temporary Work Start",
+      "case_iPad": "iPad",
+      "case_lane": "Degree",
+      "case_medicalaccommodationcodes": "Medical Accommodation Codes",
+      "case_medicalaccommodations": "Medical Accommodation(s)",
+      "case_medicalaccomodationsexpire": "Medical Accomodations Expire",
+      "case_Mentor": "Mentor",
+      "case_name": "Name",
+      "case_newthisyear": "New This Year",
+      "case_newtoimrf": "New to IMRF",
+      "case_newtotrs": "New to TRS",
+      "case_NextYearEmployeeFile": "Next Year Employee File",
+      "case_nextyearfte": "Next Year FTE",
+      "case_NextYearPosition": "Next Year Position",
+      "case_notes": "Notes (case_notes)",
+      "case_numberofassignments": "Number of Assignments",
+      "case_numberofassignments_date": "Number of Assignments (Last Updated On)",
+      "case_numberofassignments_state": "Number of Assignments (State)",
+      "case_OtherEquipment1": "Other Equipment 1",
+      "case_OtherEquipment2": "Other Equipment 2",
+      "case_OtherEquipment3": "Other Equipment 3",
+      "case_otherpay": "Other Pay",
+      "case_overrideproratedpay": "Override Prorated Pay",
+      "case_paytype": "Pay Type",
+      "case_personaldays": "Personal Days",
+      "case_pfte": "PFTE",
+      "case_pluscredithours": "Plus Credit Hours",
+      "case_Position": "Position",
+      "case_PrimaryEvaluator": "District Evaluator",
+      "case_PriorYearEmployeeFile": "Prior Year Employee File",
+      "case_projectedemployeestatus": "Projected Employee Status",
+      "case_projectionassignmentscreated": "Projection Assignments Created",
+      "case_proratedpay": "Prorated Pay",
+      "case_proratedpay_base": "Prorated Pay (Base)",
+      "case_punches_EmployeeFile_case_employeefile": "Punches",
+      "case_PurchasedService_AssignedTo_case_Emp": "Assignments (case_PurchasedService_AssignedTo_case_Emp)",
+      "case_rating": "Rating",
+      "case_ratingyear": "Rating Year",
+      "case_RecentAssignment": "Recent Assignment",
+      "case_requestedsoftware": "Requested Software",
+      "case_retired": "Retired",
+      "case_retirementtype": "Retirement Type",
+      "case_salarypriortoadvancement": "Salary Prior to Advancement",
+      "case_salarypriortoadvancement_base": "Salary Prior to Advancement (Base)",
+      "case_SecondaryEvaluator": "CASE Evaluator",
+      "case_senioritycredentials": "Seniority Credentials",
+      "case_senioritymanuallyentered": "Seniority Manually Entered",
+      "case_senioritymemo": "Seniority Memo",
+      "case_seniorityyearsemployed": "Seniority Years Employed",
+      "case_sickdays": "Sick Days",
+      "case_step": "Experience",
+      "case_StudentGrowthEvaluator": "Student Growth Evaluator",
+      "case_substitute": "Sub or Temp",
+      "case_syncchangestoprojectionfile": "Sync Changes to Projection File",
+      "case_trsstartdate": "TRS Start Date",
+      "case_trstier": "TRS Tier",
+      "case_vacationdays": "Vacation Days",
+      "case_workdays": "Work Days",
+      "case_workedpreviousesy": "Worked Previous ESY",
+      "case_year": "Year",
+      "createdby": "Created By",
+      "createdon": "Created On",
+      "createdonbehalfby": "Created By (Delegate)",
+      "exchangerate": "Exchange Rate",
+      "importsequencenumber": "Import Sequence Number",
+      "modifiedby": "Modified By",
+      "modifiedon": "Modified On",
+      "modifiedonbehalfby": "Modified By (Delegate)",
+      "organizationid": "Organization Id",
+      "overriddencreatedon": "Record Created On",
+      "processid": "Process Id",
+      "stageid": "(Deprecated) Stage Id",
+      "statecode": "Status",
+      "statuscode": "Status Reason",
+      "timezoneruleversionnumber": "Time Zone Rule Version Number",
+      "transactioncurrencyid": "Currency",
+      "traversedpath": "(Deprecated) Traversed Path",
+      "utcconversiontimezonecode": "UTC Conversion Time Zone Code",
+      "versionnumber": "Version Number"
+    },
+    "PreferredName": "Employee Files",
+    "Type": "NativeCDSDataSourceInfo"
+  },
+  {
+    "DisplayName": "Employee Files (Views)",
+    "Name": "_case_employeefile_views",
+    "RelatedEntityName": "Employee Files",
+    "TrimmedViewName": true,
+    "Type": "ViewInfo",
+    "ViewInfoNameMapping": {
+      "04f2babf-1e43-ec11-8c62-000d3a5a687f": "Seniority Current and Prior Years",
+      "116335da-29df-eb11-bacb-000d3a5991d4": "Current Year PTO",
+      "1288a6aa-cef6-ea11-a815-000d3a3b7d88": "Import",
+      "20d1358b-f49d-ee11-be37-00224808dc90": "ESY Hiring - All",
+      "2126036c-4942-ec11-8c62-000d3a5a68e6": "Current Year Seniority Tenured",
+      "24387460-ad27-4a9f-82ff-28ac6c2e3b87": "Current Files",
+      "26125c8c-55be-ef11-8ee9-6045bd013be3": "Current Year Medical Accommodations",
+      "263d2e9a-3bdb-ee11-904d-0022480b844b": "ESY Hiring - New Teachers",
+      "2c213f2a-e90d-ed11-82e5-0022480a87db": "Employee Verifications & Contracts (Non-Cert)",
+      "2cc7d5af-92a8-eb11-b1ac-000d3a32bb70": "Projection Evaluations",
+      "2d8fe8a0-92a0-4fe5-8928-6fef33bc84a4": "Employee File Lookup View",
+      "2fe4c97d-5642-ec11-8c62-000d3a5a68e6": "Current Year Seniority Tenured Equivalent",
+      "3168b1f2-d864-eb11-a812-000d3a31e2f1": "Current Year New Staff",
+      "3241ea27-5742-ec11-8c62-000d3a5a68e6": "Prior Year Seniority Tenured",
+      "43281598-3612-eb11-a813-000d3a5c0e1c": "Current Year Certified",
+      "46c1f27f-a9fe-ef11-bae2-6045bd09905a": "Website Directory",
+      "4b2b4cbc-d363-ea11-a811-000d3a3b7d88": "Former Employee Files",
+      "5006b474-54a4-eb11-b1ac-000d3a3b74f7": "Current Year Projections",
+      "5747e13d-71fd-ec11-82e5-000d3a339d7f": "Projection Year New Staff",
+      "58012e2f-4ff6-ec11-bb3d-6045bd007c4d": "Evaluations Rollover New Staff",
+      "5d1bee11-2622-ed11-b83e-000d3a31d384": "Current Evaluations (No Tenure - Office Staff)",
+      "62ae2e5e-8057-4299-83a6-182da92bdf9a": "Employee File Advanced Find View",
+      "6ae70873-5942-ec11-8c62-000d3a5a687f": "Prior Year Seniority Non Tenure Equivalent",
+      "70c6e566-ba09-ec11-b6e6-000d3a3397a1": "Current Year CEA Eligible",
+      "71c6e566-ba09-ec11-b6e6-000d3a3397a1": "Current Year Non-CEA",
+      "79eec9d8-5642-ec11-8c62-000d3a5a68e6": "Prior Year Seniority Tenure Equivalent",
+      "861fe04b-2f09-4871-ac4a-bbc429d351b0": "Employee File Associated View",
+      "8e5c96bb-e13a-ee11-bdf4-00224808dbea": "Current Calendar Letters",
+      "8ebdd964-5942-ec11-8c62-000d3a5a687f": "Current Year Seniority Non Tenured",
+      "8ed6f26f-935e-f011-bec1-000d3a34c008": "Projection Year Salaries with Experience and Degree",
+      "9d4b9363-3cdb-ee11-904d-00224808dc90": "ESY Hiring - Returning RS",
+      "a0562e3a-3cdb-ee11-904d-00224808dbea": "ESY Hiring - New RS",
+      "a0af651b-84a3-eb11-b1ac-000d3a3b74f7": "Current Year Non-Certified",
+      "a1ebc1be-639d-eb11-b1ac-00224808ab17": "Current Year Contact Information",
+      "a5d9fca7-50af-ea11-a812-000d3a5c0e1c": "Current Evaluations (All)",
+      "ad071952-2d16-ec11-b6e6-000d3a301a96": "Employee Verifications & Contracts (Certified)",
+      "b9f42360-2522-ed11-b83e-000d3a31d384": "Current Evaluations (Tenure Eligible)",
+      "c20cfee1-35af-ea11-a812-000d3a5c0e1c": "Projection Files",
+      "c8097394-f6a8-eb11-b1ac-000d3a32bb70": "Evaluations Rollover Returning Staff",
+      "ca59b6aa-d263-ea11-a811-000d3a598e50": "Past Year Files",
+      "ceb2cfd3-3bdb-ee11-904d-00224808dc90": "ESY Hiring - Returning Teachers",
+      "cf2ed9d0-2522-ed11-b83e-000d3a31d914": "Current Evaluations (No Tenure - Educational)",
+      "cf58868a-9b7d-ee11-8179-00224808dc90": "Current Year Salaries with Experience and Degree",
+      "d11fd603-d742-ea11-a812-000d3a59862f": "Employee Files Subgrid Employee",
+      "d47b1848-2622-ed11-b83e-000d3a31d914": "Current Evaluations (No Tenure - Admin)",
+      "d68f9061-f60f-eb11-a813-000d3a5c0e1c": "Current Year Files",
+      "da9dc95e-5942-ec11-8c62-000d3a5a687f": "Current Year Seniority Non Tenured Equivalent",
+      "ddfd822c-2b40-4de3-9183-977f8af4f38d": "Inactive Employee Files (System)",
+      "e75d4305-5f0e-eb11-a813-000d3a5c0e1c": "Current Year FTEs",
+      "ecc1fe21-3bdb-ee11-904d-0022480b844b": "ESY Hiring - New Paras",
+      "f36f9b6b-5942-ec11-8c62-000d3a5a68e6": "Prior Year Seniority Non Tenured",
+      "f5de9661-3bdb-ee11-904d-00224808dc90": "ESY Hiring - Returning Paras",
+      "fdb5b5f2-35db-ee11-904d-00224808dbea": "ESY Board Report",
+      "ffb8d8f7-29df-eb11-bacb-000d3a5991d4": "Projection Year PTO w/ Current Year"
+    }
+  },
+  {
+    "DisplayName": "Calendar Letter Choices",
+    "Name": "case_calendarletterchoices",
+    "OptionSetInfoNameMapping": {
+      "132220000": "CASE",
+      "132220001": "15",
+      "132220002": "16",
+      "132220003": "41",
+      "132220004": "44",
+      "132220005": "87",
+      "132220006": "89",
+      "132220007": "93",
+      "132220008": "BYO"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_calendarletter",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_calendarletter",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Change FTE (Employee Files)",
+    "Name": "case_case_employeefile_changefte",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_changefte",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_changefte",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Change Position (Employee Files)",
+    "Name": "case_case_employeefile_changeposition",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_changeposition",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_changeposition",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Check Eval Status (Employee Files)",
+    "Name": "case_case_employeefile_checkevalstatus",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_checkevalstatus",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_checkevalstatus",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Copy Assignments Into Next Year (Employee Files)",
+    "Name": "case_case_employeefile_clearprojectionassignments",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_copyassignmentsintonextyear",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_copyassignmentsintonextyear",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Enable Projection File (Employee Files)",
+    "Name": "case_case_employeefile_enableprojectionfile",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_enableprojectionfile",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_enableprojectionfile",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "ESY (Employee Files)",
+    "Name": "case_case_employeefile_esy",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esy",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_esy",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Insurance Eligible (Employee Files)",
+    "Name": "case_case_employeefile_insuranceeligible",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_insuranceeligible",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_insuranceeligible",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "New This Year (Employee Files)",
+    "Name": "case_case_employeefile_newthisyear",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_newthisyear",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_newthisyear",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "New to IMRF (Employee Files)",
+    "Name": "case_case_employeefile_newtoimrf",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_newtoimrf",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_newtoimrf",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "New to TRS (Employee Files)",
+    "Name": "case_case_employeefile_newtotrs",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_newtotrs",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_newtotrs",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Override Prorated Pay (Employee Files)",
+    "Name": "case_case_employeefile_overrideproratedpay",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_overrideproratedpay",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_overrideproratedpay",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Projection Assignments Created (Employee Files)",
+    "Name": "case_case_employeefile_projectionassignmentscreated",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_projectionassignmentscreated",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_projectionassignmentscreated",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Rating Year (Employee Files)",
+    "Name": "case_case_employeefile_ratingyear",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ratingyear",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ratingyear",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Retired (Employee Files)",
+    "Name": "case_case_employeefile_retired",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_retired",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_retired",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Seniority Manually Entered (Employee Files)",
+    "Name": "case_case_employeefile_senioritymanuallyentered",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_senioritymanuallyentered",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_senioritymanuallyentered",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Sub or Temp (Employee Files)",
+    "Name": "case_case_employeefile_substitute",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_substitute",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_substitute",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Sync Changes to Projection File (Employee Files)",
+    "Name": "case_case_employeefile_syncchangestoprojectionfile",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_syncchangestoprojectionfile",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_syncchangestoprojectionfile",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Classroom Types",
+    "Name": "case_classroomtypes",
+    "OptionSetInfoNameMapping": {
+      "132220000": "Elementary",
+      "132220001": "Pre-K",
+      "132220002": "NA"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esybuilding",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_esybuilding",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Calendar Letter Sent (Employee Files)",
+    "Name": "case_employeefile_case_calendarlettersent",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_calendarlettersent",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_calendarlettersent",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Educational Advancement (Employee Files)",
+    "Name": "case_employeefile_case_educationaladvancement1",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_educationaladvancement1",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_educationaladvancement1",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "ESY Onboarded (Employee Files)",
+    "Name": "case_employeefile_case_esyonboarded",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esyonboarded",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_esyonboarded",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "ESY Tech Provisioned (Employee Files)",
+    "Name": "case_employeefile_case_esytechprovisioned",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esytechprovisioned",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_esytechprovisioned",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Medical Accommodation(s) (Employee Files)",
+    "Name": "case_employeefile_case_medicalaccommodations",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_medicalaccommodations",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_medicalaccommodations",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Worked Previous ESY (Employee Files)",
+    "Name": "case_employeefile_case_workedpreviousesy",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_workedpreviousesy",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_workedpreviousesy",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Status (Employee Files)",
+    "Name": "case_employeefile_statecode",
+    "OptionSetInfoNameMapping": {
+      "0": "Active",
+      "1": "Inactive"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "statecode",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "StateType",
+    "RelatedColumnInvariantName": "statecode",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Status Reason (Employee Files)",
+    "Name": "case_employeefile_statuscode",
+    "OptionSetInfoNameMapping": {
+      "1": "Current",
+      "132220000": "Projection",
+      "132220001": "Offboarded",
+      "132220002": "ESY Not Hired",
+      "2": "Past"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "statuscode",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "StatusType",
+    "RelatedColumnInvariantName": "statuscode",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Employee Types",
+    "Name": "case_employeetype",
+    "OptionSetInfoNameMapping": {
+      "132220002": "Contract/Vendor",
+      "132220003": "Employee",
+      "132220004": "Intern/Student Teacher"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_employeetype",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_employeetype",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "ESY Hiring Status Choices",
+    "Name": "case_esyhiringstatuschoices",
+    "OptionSetInfoNameMapping": {
+      "132220000": "Prospective",
+      "132220001": "Interview pending",
+      "132220002": "Offered",
+      "132220003": "Hired",
+      "132220004": "NA",
+      "132220005": "Not Hired"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esyhiringstatus",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_esyhiringstatus",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Eval Cycles",
+    "Name": "case_evaluationcycles",
+    "OptionSetInfoNameMapping": {
+      "132220000": "Goal",
+      "132220001": "Formal",
+      "132220002": "Summative",
+      "132220003": "Probationary"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_evaluationcycle",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_evaluationcycle",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Eval Groups",
+    "Name": "case_evaluationgroups",
+    "OptionSetInfoNameMapping": {
+      "132220000": "A",
+      "132220001": "B",
+      "132220002": "C",
+      "132220003": "Annual"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_evaluationgroup",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_evaluationgroup",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Eval Statuses",
+    "Name": "case_evaluationstatus",
+    "OptionSetInfoNameMapping": {
+      "132220000": "1",
+      "132220001": "2",
+      "132220002": "3",
+      "132220003": "4",
+      "132220004": "T",
+      "132220005": "TE",
+      "132220006": "PT-1",
+      "132220007": "PT-2",
+      "132220008": "PT-3",
+      "132220009": "PT-4",
+      "132220010": "PT-5",
+      "132220011": "PT-T",
+      "132220012": "No Tenure - Educational",
+      "132220013": "Waived",
+      "132220014": "NA",
+      "132220015": "No Tenure - Office Staff",
+      "132220016": "No Tenure - Administrator",
+      "132220017": "No Tenure - GPaT"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_evaluationstatus",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_evaluationstatus",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Pay Type",
+    "Name": "case_paytype",
+    "OptionSetInfoNameMapping": {
+      "132220000": "Salary",
+      "132220001": "Hourly (Annualized)",
+      "132220002": "Hourly (Timesheet)",
+      "132220003": "Invoice",
+      "132220004": "Unpaid"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_paytype",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_paytype",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Projected Employee Status",
+    "Name": "case_projectedemployeestatus",
+    "OptionSetInfoNameMapping": {
+      "132220000": "Employed",
+      "132220001": "RIF/Non-renew",
+      "132220002": "RIF/Recall",
+      "132220003": "Dismissed",
+      "132220004": "Resigned",
+      "132220005": "Retired",
+      "132220006": "Internship concluded",
+      "132220007": "Vendor term end"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_projectedemployeestatus",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_projectedemployeestatus",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Rating",
+    "Name": "case_rating",
+    "OptionSetInfoNameMapping": {
+      "132220000": "Excellent",
+      "132220001": "Proficient",
+      "132220002": "Needs Improvement",
+      "132220003": "Unsatisfactory",
+      "132220004": "Not Evaluated"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_rating",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_rating",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Retirement Tiers",
+    "Name": "case_retirementtiers",
+    "OptionSetInfoNameMapping": {
+      "132220000": "Tier 1",
+      "132220001": "Tier 2",
+      "132220002": "Tier 3"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_imrftier",
+        "OptionSetReferenceEntityName": "Employee Files"
+      },
+      "OptionSetReferenceItem1": {
+        "OptionSetReferenceColumnName": "case_trstier",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_imrftier",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Retirement Type",
+    "Name": "case_retirementtype",
+    "OptionSetInfoNameMapping": {
+      "132220000": "TRS",
+      "132220001": "IMRF",
+      "132220002": "NA"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_retirementtype",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_retirementtype",
+    "RelatedEntityName": "Employee Files",
+    "Type": "OptionSetInfo"
+  }
+]

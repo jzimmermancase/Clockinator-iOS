@@ -1,0 +1,2005 @@
+[
+  {
+    "CdsFCBContext": "{\"FileType\":true,\"ImageExternalStorage\":true}",
+    "EntitySetName": "case_employees",
+    "IsHidden": false,
+    "IsSampleData": false,
+    "IsWritable": true,
+    "LogicalName": "case_employee",
+    "MaxGetRowsCount": 500,
+    "Name": "Employees",
+    "NativeCDSDataSourceInfoNameMapping": {
+      "{Attachments}": "Attachments",
+      "case_acceleratedtenure": "Accelerated Tenure",
+      "case_age": "Age",
+      "case_autooffboard": "Auto-Offboard",
+      "case_ayearagotoday": "A Year Ago Today",
+      "case_bacb": "BACB",
+      "case_bacblicensed": "BACB Licensed",
+      "case_bacbrenewal": "BACB Renewal",
+      "case_benefitseligible": "Benefits Eligible",
+      "case_bilingual": "Bilingual",
+      "case_case_checkout_CASEEmployee_case_employee": "Checkouts",
+      "case_case_equipment_CurrentEmployee_case_emplo": "Equipment",
+      "case_caseemail": "CASE Email",
+      "case_caseemployee": "CASE Employee",
+      "case_casenetworkpolicy": "CASE Network Policy",
+      "case_cellphone1": "Primary Phone",
+      "case_certified": "PEL Licensed",
+      "case_checkfrontlineforthefollowingdocuments": "Check Frontline for the Following Documents",
+      "case_city": "City",
+      "case_confirmedvaccindated": "Confirmed Vaccinated",
+      "case_CurrentEmployeeFile": "Current Employee File",
+      "case_CurrentQuarantine": "Current Quarantine",
+      "case_CurrentYearESYFile": "Current Year ESY File",
+      "case_dateofbirth": "Date of Birth",
+      "case_directoryphone": "Directory Phone",
+      "case_districtemail1": "District Email 1",
+      "case_districtemail2": "District Email 2",
+      "case_emergencycellphone": "Emergency Cell Phone",
+      "case_emergencycity": "Emergency City",
+      "case_emergencyhomephone": "Emergency Home Phone",
+      "case_emergencyname": "Emergency Name",
+      "case_emergencyrelationship": "Emergency Relationship",
+      "case_emergencystate": "Emergency State",
+      "case_emergencystreet1": "Emergency Street 1",
+      "case_emergencystreet2": "Emergency Street 2",
+      "case_emergencyzip": "Emergency Zip",
+      "case_employee_Annotations": "Notes",
+      "case_employee_AsyncOperations": "System Jobs",
+      "case_employee_BulkDeleteFailures": "Bulk Delete Failures",
+      "case_Employee_case_Employee_SystemUser": "Users",
+      "case_employee_DuplicateBaseRecord": "Duplicate Records (case_employee_DuplicateBaseRecord)",
+      "case_employee_DuplicateMatchingRecord": "Duplicate Records (case_employee_DuplicateMatchingRecord)",
+      "case_employee_MailboxTrackingFolders": "Mailbox Auto Tracking Folders",
+      "case_employee_NextCareer_case_employee": "Employees (case_employee_NextCareer_case_employee)",
+      "case_employee_PrincipalObjectAttributeAccesses": "Field Sharing",
+      "case_employee_PriorCareer_case_employee": "Employees (case_employee_PriorCareer_case_employee)",
+      "case_employee_ProcessSession": "Process Sessions",
+      "case_employee_SharePointDocumentLocations": "Document Locations",
+      "case_employee_SyncErrors": "Sync Errors",
+      "case_EmployeeFile_case_Employee_case_Empl": "Employee Files (case_EmployeeFile_case_Employee_case_Empl)",
+      "case_EmployeeFile_Mentor_case_Employee": "Employee Files (case_EmployeeFile_Mentor_case_Employee)",
+      "case_employeeid": "Employee",
+      "case_esyapplication1": "ESY Application",
+      "case_esycontract": "ESY Contract",
+      "case_esypayrollmethod": "ESY Payroll Method",
+      "case_esystatus": "ESY Type",
+      "case_Evaluator_Employee_case_Employee": "Evaluators",
+      "case_firstday": "First Day",
+      "case_firstname": "First Name",
+      "case_gender": "Gender",
+      "case_givencba": "Given CBA",
+      "case_giventechinfo": "Given Tech Info",
+      "case_hiredate": "Hire Date",
+      "case_hispaniclatino": "Hispanic/Latino",
+      "case_homephone1": "Additional Phone",
+      "case_idfpr": "IDFPR",
+      "case_idfprlicensed": "IDFPR Licensed",
+      "case_idfprrenewal": "IDFPR Renewal",
+      "case_iein": "IEIN",
+      "case_lastday": "Last Day",
+      "case_lastname": "Last Name",
+      "case_lifethreateningbleeding": "Life Threatening Bleeding",
+      "case_maidenname": "Maiden Name",
+      "case_mandatedreporterage": "Mandated Reporter Age",
+      "case_mandatedreporterdate": "Mandated Reporter Date",
+      "case_mandatedtrainingage": "Mandated Training Age",
+      "case_mandatedtrainingdate": "Mandated Training Date",
+      "case_middlename": "Middle Name",
+      "case_monthsemployed": "Months Employed",
+      "case_multiplecareers": "Multiple Careers",
+      "case_mustselfcertify": "Must Self Certify",
+      "case_name": "Name",
+      "case_new": "New",
+      "case_NextCareer": "Next Career",
+      "case_nickname": "Nickname",
+      "case_nthcareer": "Nth Career",
+      "case_ofbabsencemanagement": "Absence Management Deactivated",
+      "case_ofbbenefitsunenrolled": "Benefits Unenrolled",
+      "case_ofbidpropertysurrendered": "ID/Property Surrendered",
+      "case_ofbimrftrsunenrolled": "IMRF/TRS Unenrolled",
+      "case_ofbsdsdeactivated": "SDS Deactivated",
+      "case_offboarddate": "Offboard Date",
+      "case_offboarddate2": "Offboard Date 2",
+      "case_onagencycontract": "Agency Contract",
+      "case_onbabsencebalancesupdated": "Absence Balances Updated",
+      "case_onbabsencemanagment": "Created in Absence Managment",
+      "case_onbackcheckauth": "Background Check Authorization",
+      "case_onbackcheckreport": "Federal Background Check Report",
+      "case_onbagencycontract": "OLD Agency Contract",
+      "case_onbbackcheckauth": "OLD Background Check Authorization",
+      "case_onbbackcheckreport": "OLD Background Check Report",
+      "case_onbdirectdeposit": "OLD Direct Deposit",
+      "case_onbdistrictsnotified": "OLD District(s) Notified",
+      "case_onbdrugalcoholpolicy": "OLD Drug and Alcohol Policy",
+      "case_onbehrfaithslaw": "OLD EHR (Faith's Law)",
+      "case_onbemploymentverification": "OLD Employment Verification",
+      "case_onbevalletter": "OLD Eval Letter",
+      "case_onbgivenbenefitssummary": "OLD Given Benefits Summary",
+      "case_onbgiventrsimrfinfo": "OLD Given TRS/IMRF Info",
+      "case_onbi9": "OLD I9",
+      "case_onbidentification": "Identification",
+      "case_onbinsuranceappwaiver": "OLD Insurance App/Waiver",
+      "case_onbisbelicense": "OLD PEL License Received",
+      "case_onbmvay": "OLD Murder/Violence Against Youth",
+      "case_onbnetworkpolicy": "OLD CASE Network Policy",
+      "case_onbphysical": "OLD Physical/TB Test",
+      "case_onbraceethnicity": "Race/Ethnicity",
+      "case_onbretirement": "Enrolled in Retirement",
+      "case_onbsds": "Added to SDS",
+      "case_onbsexoffender": "OLD Sex Offender",
+      "case_onbsocialsecuritywaiver": "OLD Social Security Waiver",
+      "case_onbstatelicense": "OLD State License",
+      "case_onbtranscripts": "Transcripts",
+      "case_onbunionnotified": "Union Notified",
+      "case_onbw4federal": "OLD W4 Federal",
+      "case_onbw4state": "OLD W4 State",
+      "case_ondirectdeposit": "Direct Deposit",
+      "case_ondistrictsnotified": "Districts Notified",
+      "case_ondrugandalcoholpolicy": "Drug and Alcohol Policy",
+      "case_onehrfaithslaw": "EHR (Faith's Law)",
+      "case_onemploymentverification": "Employment Verification",
+      "case_onevalletter": "Eval Letter",
+      "case_ongivenbenefitssummary": "Given Benefits Summary",
+      "case_ongiventrsimrfinfo": "Given TRS/IMRF Info",
+      "case_oni9": "I9",
+      "case_oninsuranceappwaiver": "Insurance App/Waiver",
+      "case_onmandatedreporter": "Mandated Reporter",
+      "case_onmvay": "Murder/Violence Against Youth",
+      "case_onpellicensereceived": "PEL License Received",
+      "case_onphysicaltbtest": "Physical",
+      "case_onsexoffender": "Sex Offender",
+      "case_onstatelicense": "State License",
+      "case_onw4federal": "W4 Federal",
+      "case_onw4state": "W4 State",
+      "case_overridelicensingtoggles": "Override Licensing Toggles",
+      "case_pelrenewal": "PEL Renewal",
+      "case_personalemail": "Personal Email",
+      "case_photo": "Photo",
+      "case_photoid": "case_PhotoId",
+      "case_PriorCareer": "Prior Career",
+      "case_priorcareermonthsemployed": "Prior Career Months Employed",
+      "case_priorcareeryearsemployed": "Prior Career Years Employed",
+      "case_race": "Race",
+      "case_removedfromgsuite": "Removed from GSuite",
+      "case_sdsnumber": "SDS Number",
+      "case_SelfCertification_Employee_case_Empl": "Self Certifications",
+      "case_selfcertifiedtoday": "Self Certified Today",
+      "case_selfdisclosurefaithslaw": "Self-Disclosure (Faith's Law)",
+      "case_socialsecuritywaiver": "Social Security Waiver",
+      "case_ssn": "SSN",
+      "case_startingdegree": "Starting Degree",
+      "case_startingexperience": "Starting Experience",
+      "case_startingsalary": "Starting Salary",
+      "case_startingsalary_base": "Starting Salary (Base)",
+      "case_state": "State",
+      "case_statebackgroundcheckreport": "State Background Check Report",
+      "case_street1": "Street 1",
+      "case_street2": "Street 2",
+      "case_suffix": "Suffix",
+      "case_tbtest": "TB Test",
+      "case_tenure": "Tenure",
+      "case_tenureportability": "Tenure Portability",
+      "case_title": "Title",
+      "case_tofbcasebaseunlicensed": "CASEBase Unlicensed",
+      "case_tofbcomputerreturned": "Computer Returned",
+      "case_tofbemaildeactivated": "Email Deactivated",
+      "case_tofbembraceevaldeactivated": "Embrace Eval Deactivated",
+      "case_tofbipadreturned": "iPad Returned",
+      "case_tofbremovedfromcopierdirectory": "Removed from Copier Directory",
+      "case_tofbremovedfrominfinitec": "Removed from Infinitec",
+      "case_tofbremovedfromwebsitedirectory": "Removed from Website Directory",
+      "case_tofbremovedmstaccess": "Removed MST Access",
+      "case_tofbremovedvoicemailinbox": "Removed Voicemail Inbox",
+      "case_tonbabsencemanaccess": "Absence Manager Access",
+      "case_tonbcasebase": "CASEBase",
+      "case_tonbcomputer": "Computer",
+      "case_tonbcopierdirectory": "Copier Directory",
+      "case_tonbemailaccount": "Email Account",
+      "case_tonbembraceeval": "Embrace Eval",
+      "case_tonbgroups": "Groups",
+      "case_tonbgsuiteaccount": "Google Workspace Acct",
+      "case_tonbinfiniteccampaign": "Infinitec Campaign",
+      "case_tonbipad": "iPad",
+      "case_tonbmyservicetrackeraccess": "My Service Tracker Access",
+      "case_tonbvoicemailinbox": "Voicemail Inbox",
+      "case_tonbwebsitedirectory": "Website Directory",
+      "case_trs": "Retirement Type",
+      "case_UserAccount": "User Account",
+      "case_vaccinationnote": "Vaccination Note",
+      "case_yearsemployed1": "Years Employed",
+      "case_zip": "Zip",
+      "createdby": "Created By",
+      "createdon": "Created On",
+      "createdonbehalfby": "Created By (Delegate)",
+      "exchangerate": "Exchange Rate",
+      "importsequencenumber": "Import Sequence Number",
+      "modifiedby": "Modified By",
+      "modifiedon": "Modified On",
+      "modifiedonbehalfby": "Modified By (Delegate)",
+      "organizationid": "Organization Id",
+      "overriddencreatedon": "Record Created On",
+      "processid": "Process Id",
+      "stageid": "(Deprecated) Stage Id",
+      "statecode": "Status",
+      "statuscode": "Status Reason",
+      "timezoneruleversionnumber": "Time Zone Rule Version Number",
+      "transactioncurrencyid": "Currency",
+      "traversedpath": "(Deprecated) Traversed Path",
+      "utcconversiontimezonecode": "UTC Conversion Time Zone Code",
+      "versionnumber": "Version Number"
+    },
+    "PreferredName": "Employees",
+    "Type": "NativeCDSDataSourceInfo"
+  },
+  {
+    "DisplayName": "Employees (Views)",
+    "Name": "_case_employee_views",
+    "RelatedEntityName": "Employees",
+    "TrimmedViewName": true,
+    "Type": "ViewInfo",
+    "ViewInfoNameMapping": {
+      "0e49c2d6-17f1-ee11-904c-00224808d95d": "Mandated Training",
+      "0ee8a223-969b-ee11-be37-00224808dc90": "ESY Active Employees",
+      "110ec678-a7d2-4987-b764-1a254a1a0230": "Employee Advanced Find View",
+      "240c924b-800a-ec11-b6e6-000d3a3392a5": "COVID-19 Vaccination Status",
+      "2d05cc2d-a929-412d-9adb-db497d01c8f2": "Employee Associated View",
+      "2df1fe9b-f7e3-eb11-bacb-000d3a32d43d": "New Staff < 8 Months",
+      "2fac2816-c673-f011-bec3-6045bd09905a": "Onboarding",
+      "5e8dc960-c4dc-ee11-904d-00224808dbea": "ESY Onboarding Checklist",
+      "76ab371c-f8f6-ec11-bb3d-6045bd007c4d": "Active + Inactive Employees",
+      "8565998c-ba68-f011-bec3-6045bd099326": "Offboarding",
+      "85d9d2cd-4a62-f011-bec3-6045bd099326": "Careers",
+      "98938558-588e-eb11-a812-000d3a32c591": "Active Employees Contact Info",
+      "a45d3580-afa9-44d0-93be-eeacfb786251": "Active Employees",
+      "b60e8e18-85d6-ea11-a813-000d3a5c0e1c": "Self Certification",
+      "b9cfa87d-3985-4453-9211-3bfc366cede6": "Employee Lookup View",
+      "d45e9e17-be63-ea11-a811-000d3a598e50": "Inactive Employees",
+      "d5b8b76a-d18c-f011-b4cb-00224808652a": "CEA Members",
+      "d6f4da41-2154-ef11-a317-0022480b6637": "Insurance Dataset Report",
+      "ecac6ff7-65fb-ee11-a1ff-00224808d95d": "All Employees (Active + Non + ESY)",
+      "f243271d-cf9d-ee11-be37-00224808da2a": "ESY Active Employees w/ non-ESY"
+    }
+  },
+  {
+    "DisplayName": "Accelerated Tenure (Employees)",
+    "Name": "case_case_employee_acceleratedtenure",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_acceleratedtenure",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_acceleratedtenure",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Benefits Eligible (Employees)",
+    "Name": "case_case_employee_benefitseligible",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_benefitseligible",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_benefitseligible",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Bilingual (Employees)",
+    "Name": "case_case_employee_bilingual",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_bilingual",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_bilingual",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "CASE Employee (Employees)",
+    "Name": "case_case_employee_caseemployee",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_caseemployee",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_caseemployee",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "PEL Licensed (Employees)",
+    "Name": "case_case_employee_certified",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_certified",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_certified",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Confirmed Vaccinated (Employees)",
+    "Name": "case_case_employee_confirmedvaccindated",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_confirmedvaccindated",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_confirmedvaccindated",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Hispanic/Latino (Employees)",
+    "Name": "case_case_employee_hispaniclatino",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_hispaniclatino",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_hispaniclatino",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "IDFPR Licensed (Employees)",
+    "Name": "case_case_employee_idfprlicensed",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_idfprlicensed",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_idfprlicensed",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Must Self Certify (Employees)",
+    "Name": "case_case_employee_mustselfcertify",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_mustselfcertify",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_mustselfcertify",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "New (Employees)",
+    "Name": "case_case_employee_new",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_new",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_new",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Override Licensing Toggles (Employees)",
+    "Name": "case_case_employee_overridelicensingtoggles",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_overridelicensingtoggles",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_overridelicensingtoggles",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Race/Ethnicity (Employees)",
+    "Name": "case_case_employee_raceethnicity",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onbraceethnicity",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onbraceethnicity",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Removed from GSuite (Employees)",
+    "Name": "case_case_employee_removedfromgsuite",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_removedfromgsuite",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_removedfromgsuite",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Self Certified Today (Employees)",
+    "Name": "case_case_employee_selfcertifiedtoday",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_selfcertifiedtoday",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_selfcertifiedtoday",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Tenure Portability (Employees)",
+    "Name": "case_case_employee_tenureportability",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tenureportability",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tenureportability",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Google Workspace Acct (Employees)",
+    "Name": "case_case_employee_tonbgsuiteaccount",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tonbgsuiteaccount",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tonbgsuiteaccount",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Retirement Type (Employees)",
+    "Name": "case_case_employee_trs",
+    "OptionSetInfoNameMapping": {
+      "0": "IMRF",
+      "1": "TRS"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_trs",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_trs",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Auto-Offboard (Employees)",
+    "Name": "case_employee_case_autooffboard",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_autooffboard",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_autooffboard",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "BACB Licensed (Employees)",
+    "Name": "case_employee_case_bacblicensed",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_bacblicensed",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_bacblicensed",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "CASE Network Policy (Employees)",
+    "Name": "case_employee_case_casenetworkpolicy",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_casenetworkpolicy",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_casenetworkpolicy",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "ESY Contract (Employees)",
+    "Name": "case_employee_case_esycontract",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esycontract",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_esycontract",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Multiple Careers (Employees)",
+    "Name": "case_employee_case_multiplecareers",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_multiplecareers",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_multiplecareers",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Agency Contract (Employees)",
+    "Name": "case_employee_case_onagencycontract",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onagencycontract",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onagencycontract",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Background Check Authorization (Employees)",
+    "Name": "case_employee_case_onbackcheckauth",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onbackcheckauth",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onbackcheckauth",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Federal Background Check Report (Employees)",
+    "Name": "case_employee_case_onbackcheckreport",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onbackcheckreport",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onbackcheckreport",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Direct Deposit (Employees)",
+    "Name": "case_employee_case_ondirectdeposit",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ondirectdeposit",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ondirectdeposit",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Districts Notified (Employees)",
+    "Name": "case_employee_case_ondistrictsnotified",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ondistrictsnotified",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ondistrictsnotified",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Drug and Alcohol Policy (Employees)",
+    "Name": "case_employee_case_ondrugandalcoholpolicy",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ondrugandalcoholpolicy",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ondrugandalcoholpolicy",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "EHR (Faith's Law) (Employees)",
+    "Name": "case_employee_case_onehrfaithslaw",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onehrfaithslaw",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onehrfaithslaw",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Employment Verification (Employees)",
+    "Name": "case_employee_case_onemploymentverification",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onemploymentverification",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onemploymentverification",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Eval Letter (Employees)",
+    "Name": "case_employee_case_onevalletter",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onevalletter",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onevalletter",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Given Benefits Summary (Employees)",
+    "Name": "case_employee_case_ongivenbenefitssummary",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ongivenbenefitssummary",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ongivenbenefitssummary",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Given TRS/IMRF Info (Employees)",
+    "Name": "case_employee_case_ongiventrsimrfinfo",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ongiventrsimrfinfo",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ongiventrsimrfinfo",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "I9 (Employees)",
+    "Name": "case_employee_case_oni9",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_oni9",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_oni9",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Insurance App/Waiver (Employees)",
+    "Name": "case_employee_case_oninsuranceappwaiver",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_oninsuranceappwaiver",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_oninsuranceappwaiver",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Mandated Reporter (Employees)",
+    "Name": "case_employee_case_onmandatedreporter",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onmandatedreporter",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onmandatedreporter",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Murder/Violence Against Youth (Employees)",
+    "Name": "case_employee_case_onmvay",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onmvay",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onmvay",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "PEL License Received (Employees)",
+    "Name": "case_employee_case_onpellicensereceived",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onpellicensereceived",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onpellicensereceived",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Physical (Employees)",
+    "Name": "case_employee_case_onphysicaltbtest",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onphysicaltbtest",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onphysicaltbtest",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Sex Offender (Employees)",
+    "Name": "case_employee_case_onsexoffender",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onsexoffender",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onsexoffender",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "State License (Employees)",
+    "Name": "case_employee_case_onstatelicense",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onstatelicense",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onstatelicense",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "W4 Federal (Employees)",
+    "Name": "case_employee_case_onw4federal",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onw4federal",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onw4federal",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "W4 State (Employees)",
+    "Name": "case_employee_case_onw4state",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onw4state",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onw4state",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Self-Disclosure (Faith's Law) (Employees)",
+    "Name": "case_employee_case_selfdisclosurefaithslaw",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_selfdisclosurefaithslaw",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_selfdisclosurefaithslaw",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "State Background Check Report (Employees)",
+    "Name": "case_employee_case_statebackgroundcheckreport",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_statebackgroundcheckreport",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_statebackgroundcheckreport",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "TB Test (Employees)",
+    "Name": "case_employee_case_tbtest",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tbtest",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tbtest",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Status (Employees)",
+    "Name": "case_employee_statecode",
+    "OptionSetInfoNameMapping": {
+      "0": "Active",
+      "1": "Inactive"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "statecode",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "StateType",
+    "RelatedColumnInvariantName": "statecode",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Status Reason (Employees)",
+    "Name": "case_employee_statuscode",
+    "OptionSetInfoNameMapping": {
+      "1": "Active",
+      "132220000": "RIF",
+      "132220001": "Retired",
+      "132220002": "Terminated",
+      "132220003": "Unspecified",
+      "132220004": "Internship Concluded",
+      "132220005": "Vendor Term End",
+      "132220006": "Death",
+      "2": "Resigned"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "statuscode",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "StatusType",
+    "RelatedColumnInvariantName": "statuscode",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "ESY Employee Type Choices",
+    "Name": "case_esystatuschoices",
+    "OptionSetInfoNameMapping": {
+      "132220000": "No ESY",
+      "132220001": "Regular plus ESY",
+      "132220002": "ESY Only"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esystatus",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_esystatus",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Gender",
+    "Name": "case_gender",
+    "OptionSetInfoNameMapping": {
+      "132220000": "M",
+      "132220001": "F"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_gender",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_gender",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Lane",
+    "Name": "case_lane",
+    "OptionSetInfoNameMapping": {
+      "132220000": "BA",
+      "132220001": "BA15",
+      "132220002": "MA",
+      "132220003": "MA15",
+      "132220004": "MA30",
+      "132220005": "MA45",
+      "132220006": "MA60/Doct",
+      "132220007": "MA75/Doct15",
+      "132220008": "MA90/Doct30",
+      "132220009": "MA105/Doct45"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_startingdegree",
+        "OptionSetReferenceEntityName": "Employees"
+      },
+      "OptionSetReferenceItem1": {
+        "OptionSetReferenceColumnName": "case_lane",
+        "OptionSetReferenceEntityName": "Employee Files"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_startingdegree",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Absence Management Deactivated (Employees)",
+    "Name": "case_ofbabsencemanagement",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ofbabsencemanagement",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ofbabsencemanagement",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Benefits Unenrolled (Employees)",
+    "Name": "case_ofbbenefitsunenrolled",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ofbbenefitsunenrolled",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ofbbenefitsunenrolled",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "ID/Property Surrendered (Employees)",
+    "Name": "case_ofbidpropertysurrendered",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ofbidpropertysurrendered",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ofbidpropertysurrendered",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "IMRF/TRS Unenrolled (Employees)",
+    "Name": "case_ofbimrftrsunenrolled",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ofbimrftrsunenrolled",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ofbimrftrsunenrolled",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "SDS Deactivated (Employees)",
+    "Name": "case_ofbsdsdeactivated",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_ofbsdsdeactivated",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_ofbsdsdeactivated",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Created in Absence Managment (Employees)",
+    "Name": "case_onbabsencemanagment",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onbabsencemanagment",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onbabsencemanagment",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Identification (Employees)",
+    "Name": "case_onbidentification",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onbidentification",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onbidentification",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Enrolled in Retirement (Employees)",
+    "Name": "case_onbretirement",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onbretirement",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onbretirement",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Added to SDS (Employees)",
+    "Name": "case_onbsds",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onbsds",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onbsds",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Transcripts (Employees)",
+    "Name": "case_onbtranscripts",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onbtranscripts",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onbtranscripts",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Union Notified (Employees)",
+    "Name": "case_onbunionnotified",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_onbunionnotified",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_onbunionnotified",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Payroll Mathods",
+    "Name": "case_payrollmathods",
+    "OptionSetInfoNameMapping": {
+      "132220000": "Direct Deposit",
+      "132220001": "Paper Check",
+      "132220002": "N/A"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esypayrollmethod",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_esypayrollmethod",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Race",
+    "Name": "case_race",
+    "OptionSetInfoNameMapping": {
+      "132220000": "American Indian or Alaska Native",
+      "132220001": "Asian",
+      "132220002": "Black or African American",
+      "132220003": "Native Hawaiian or Other Pacific Islander",
+      "132220004": "White",
+      "132220005": "Hispanic/Latino(a)"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_race",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_race",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Tech Onboarding Options",
+    "Name": "case_techonboardingoptions",
+    "OptionSetInfoNameMapping": {
+      "132220000": "N/A",
+      "132220001": "Pending",
+      "132220002": "On Request",
+      "132220003": "Complete"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tonbcasebase",
+        "OptionSetReferenceEntityName": "Employees"
+      },
+      "OptionSetReferenceItem1": {
+        "OptionSetReferenceColumnName": "case_tonbmyservicetrackeraccess",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_tonbcasebase",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Tenure",
+    "Name": "case_tenure",
+    "OptionSetInfoNameMapping": {
+      "132220000": "None",
+      "132220001": "Tenure",
+      "132220002": "Tenure Equivalent",
+      "132220003": "Retired"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tenure",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_tenure",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Title",
+    "Name": "case_title",
+    "OptionSetInfoNameMapping": {
+      "132220000": "Mr.",
+      "132220001": "Ms.",
+      "132220002": "Mrs.",
+      "132220003": "Dr."
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_title",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_title",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "CASEBase Unlicensed (Employees)",
+    "Name": "case_tofbcasebaseunlicensed",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tofbcasebaseunlicensed",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tofbcasebaseunlicensed",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Computer Returned (Employees)",
+    "Name": "case_tofbcomputerreturned",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tofbcomputerreturned",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tofbcomputerreturned",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Email Deactivated (Employees)",
+    "Name": "case_tofbemaildeactivated",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tofbemaildeactivated",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tofbemaildeactivated",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Embrace Eval Deactivated (Employees)",
+    "Name": "case_tofbembraceevaldeactivated",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tofbembraceevaldeactivated",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tofbembraceevaldeactivated",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "iPad Returned (Employees)",
+    "Name": "case_tofbipadreturned",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tofbipadreturned",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tofbipadreturned",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Removed from Copier Directory (Employees)",
+    "Name": "case_tofbremovedfromcopierdirectory",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tofbremovedfromcopierdirectory",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tofbremovedfromcopierdirectory",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Removed from Infinitec (Employees)",
+    "Name": "case_tofbremovedfrominfinitec",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tofbremovedfrominfinitec",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tofbremovedfrominfinitec",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Removed from Website Directory (Employees)",
+    "Name": "case_tofbremovedfromwebsitedirectory",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tofbremovedfromwebsitedirectory",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tofbremovedfromwebsitedirectory",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Removed MST Access (Employees)",
+    "Name": "case_tofbremovedmstaccess",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tofbremovedmstaccess",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tofbremovedmstaccess",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Removed Voicemail Inbox (Employees)",
+    "Name": "case_tofbremovedvoicemailinbox",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tofbremovedvoicemailinbox",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tofbremovedvoicemailinbox",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Absence Manager Access (Employees)",
+    "Name": "case_tonbabsencemanaccess",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tonbabsencemanaccess",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tonbabsencemanaccess",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Copier Directory (Employees)",
+    "Name": "case_tonbcopierdirectory",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tonbcopierdirectory",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tonbcopierdirectory",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Email Account (Employees)",
+    "Name": "case_tonbemailaccount",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tonbemailaccount",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tonbemailaccount",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Embrace Eval (Employees)",
+    "Name": "case_tonbembraceeval",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tonbembraceeval",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tonbembraceeval",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Groups (Employees)",
+    "Name": "case_tonbgroups",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tonbgroups",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tonbgroups",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Infinitec Campaign (Employees)",
+    "Name": "case_tonbinfiniteccampaign",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tonbinfiniteccampaign",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tonbinfiniteccampaign",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Website Directory (Employees)",
+    "Name": "case_tonbwebsitedirectory",
+    "OptionSetInfoNameMapping": {
+      "0": "No",
+      "1": "Yes"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_tonbwebsitedirectory",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_tonbwebsitedirectory",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Yes No N/A",
+    "Name": "case_yesnona",
+    "OptionSetInfoNameMapping": {
+      "132220000": "Yes",
+      "132220001": "No",
+      "132220002": "N/A"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": true,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_esyapplication1",
+        "OptionSetReferenceEntityName": "Employees"
+      },
+      "OptionSetReferenceItem1": {
+        "OptionSetReferenceColumnName": "case_socialsecuritywaiver",
+        "OptionSetReferenceEntityName": "Employees"
+      }
+    },
+    "OptionSetTypeKey": "PicklistType",
+    "RelatedColumnInvariantName": "case_esyapplication1",
+    "RelatedEntityName": "Employees",
+    "Type": "OptionSetInfo"
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "CdsFCBContext": "{\"FileType\":true,\"ImageExternalStorage\":true}",
+    "EntitySetName": "case_clocks",
+    "IsHidden": false,
+    "IsSampleData": false,
+    "IsWritable": true,
+    "LogicalName": "case_clock",
+    "MaxGetRowsCount": 500,
+    "Name": "Clocks",
+    "NativeCDSDataSourceInfoNameMapping": {
+      "_ownerid_value": "Owner",
+      "case_clock_AsyncOperations": "System Jobs",
+      "case_clock_BulkDeleteFailures": "Bulk Delete Failures",
+      "case_clock_DuplicateBaseRecord": "Duplicate Records (case_clock_DuplicateBaseRecord)",
+      "case_clock_DuplicateMatchingRecord": "Duplicate Records (case_clock_DuplicateMatchingRecord)",
+      "case_clock_MailboxTrackingFolders": "Mailbox Auto Tracking Folders",
+      "case_clock_PrincipalObjectAttributeAccesses": "Field Sharing",
+      "case_clock_ProcessSession": "Process Sessions",
+      "case_clock_SyncErrors": "Sync Errors",
+      "case_clockid": "Clock",
+      "case_date": "Date and Time",
+      "case_EmployeeFile": "Employee File",
+      "case_memo": "Memo",
+      "case_name": "Name",
+      "case_picture": "Picture",
+      "case_pictureid": "case_PictureId",
+      "case_type": "Type",
+      "case_Year": "Year",
+      "createdby": "Created By",
+      "createdon": "Created On",
+      "createdonbehalfby": "Created By (Delegate)",
+      "importsequencenumber": "Import Sequence Number",
+      "modifiedby": "Modified By",
+      "modifiedon": "Modified On",
+      "modifiedonbehalfby": "Modified By (Delegate)",
+      "overriddencreatedon": "Record Created On",
+      "owningbusinessunit": "Owning Business Unit",
+      "owningteam": "Owning Team",
+      "owninguser": "Owning User",
+      "statecode": "Status",
+      "statuscode": "Status Reason",
+      "timezoneruleversionnumber": "Time Zone Rule Version Number",
+      "utcconversiontimezonecode": "UTC Conversion Time Zone Code",
+      "versionnumber": "Version Number"
+    },
+    "PreferredName": "Clocks",
+    "Type": "NativeCDSDataSourceInfo"
+  },
+  {
+    "DisplayName": "Clocks (Views)",
+    "Name": "_case_clock_views",
+    "RelatedEntityName": "Clocks",
+    "TrimmedViewName": true,
+    "Type": "ViewInfo",
+    "ViewInfoNameMapping": {
+      "4f694faf-d67e-427b-9933-fc65c79021fe": "Active Clocks",
+      "7468877a-e2b7-4c59-9b8b-858100b4e9f9": "Clock Advanced Find View",
+      "af5accf3-f0e9-4115-81a6-ce88564e27be": "Clock Associated View",
+      "dfa2bc36-cccd-4ab0-bef5-4a84a6ec074e": "Clock Lookup View",
+      "fb4d17f7-d9b9-49b7-b430-efd8ead31312": "Inactive Clocks"
+    }
+  },
+  {
+    "DisplayName": "Type (Clocks)",
+    "Name": "case_clock_case_type",
+    "OptionSetInfoNameMapping": {
+      "0": "Out",
+      "1": "In"
+    },
+    "OptionSetIsBooleanValued": true,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "case_type",
+        "OptionSetReferenceEntityName": "Clocks"
+      }
+    },
+    "OptionSetTypeKey": "BooleanType",
+    "RelatedColumnInvariantName": "case_type",
+    "RelatedEntityName": "Clocks",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Status (Clocks)",
+    "Name": "case_clock_statecode",
+    "OptionSetInfoNameMapping": {
+      "0": "Active",
+      "1": "Inactive"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "statecode",
+        "OptionSetReferenceEntityName": "Clocks"
+      }
+    },
+    "OptionSetTypeKey": "StateType",
+    "RelatedColumnInvariantName": "statecode",
+    "RelatedEntityName": "Clocks",
+    "Type": "OptionSetInfo"
+  },
+  {
+    "DisplayName": "Status Reason (Clocks)",
+    "Name": "case_clock_statuscode",
+    "OptionSetInfoNameMapping": {
+      "1": "Active",
+      "2": "Inactive"
+    },
+    "OptionSetIsBooleanValued": false,
+    "OptionSetIsGlobal": false,
+    "OptionSetReference": {
+      "OptionSetReferenceItem0": {
+        "OptionSetReferenceColumnName": "statuscode",
+        "OptionSetReferenceEntityName": "Clocks"
+      }
+    },
+    "OptionSetTypeKey": "StatusType",
+    "RelatedColumnInvariantName": "statuscode",
+    "RelatedEntityName": "Clocks",
+    "Type": "OptionSetInfo"
+  }
+]

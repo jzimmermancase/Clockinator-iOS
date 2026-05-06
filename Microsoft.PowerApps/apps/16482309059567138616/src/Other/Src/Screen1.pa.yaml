@@ -1,0 +1,1040 @@
+# ************************************************************************************************
+# Warning: YAML source code for Canvas Apps should only be used to review changes made within Power Apps Studio and for minor edits (Preview).
+# Use the maker portal to create and edit your Power Apps.
+# 
+# The schema file for Canvas Apps is available at https://go.microsoft.com/fwlink/?linkid=2304907
+# 
+# For more information, visit https://go.microsoft.com/fwlink/?linkid=2292623
+# ************************************************************************************************
+Screens:
+  Screen1:
+    Properties:
+      LoadingSpinnerColor: =RGBA(56, 96, 178, 1)
+    Children:
+      - Functions:
+          Control: GroupContainer@1.5.0
+          Variant: ManualLayout
+          Properties:
+            Height: =1024
+            Width: =768
+          Children:
+            - TimeUpdate:
+                Control: Timer@2.1.0
+                Properties:
+                  AutoStart: =true
+                  BorderColor: =ColorFade(Self.Fill, -15%)
+                  Color: =RGBA(255, 255, 255, 1)
+                  DisabledBorderColor: =ColorFade(Self.BorderColor, 70%)
+                  DisabledColor: =ColorFade(Self.Fill, 90%)
+                  DisabledFill: =ColorFade(Self.Fill, 70%)
+                  Duration: =1000
+                  Fill: =RGBA(56, 96, 178, 1)
+                  Font: =Font.'Open Sans'
+                  HoverBorderColor: =ColorFade(Self.BorderColor, 20%)
+                  HoverColor: =RGBA(255, 255, 255, 1)
+                  HoverFill: =ColorFade(RGBA(56, 96, 178, 1), -20%)
+                  OnTimerEnd: =Set(trueNow,Now())
+                  PressedBorderColor: =Self.Fill
+                  PressedColor: =Self.Fill
+                  PressedFill: =Self.Color
+                  Repeat: =true
+                  X: =522
+                  Y: =398
+            - SuccessTimer:
+                Control: Timer@2.1.0
+                Properties:
+                  BorderColor: =ColorFade(Self.Fill, -15%)
+                  Color: =RGBA(255, 255, 255, 1)
+                  DisabledBorderColor: =ColorFade(Self.BorderColor, 70%)
+                  DisabledColor: =ColorFade(Self.Fill, 90%)
+                  DisabledFill: =ColorFade(Self.Fill, 70%)
+                  Duration: =4000
+                  Fill: =RGBA(56, 96, 178, 1)
+                  Font: =Font.'Open Sans'
+                  HoverBorderColor: =ColorFade(Self.BorderColor, 20%)
+                  HoverColor: =RGBA(255, 255, 255, 1)
+                  HoverFill: =ColorFade(RGBA(56, 96, 178, 1), -20%)
+                  OnTimerEnd: |-
+                    =Set(showSuccess,false);
+                    Set(
+                        clockUser,
+                        Blank()
+                    );
+                    Set(
+                        clockEmployee,
+                        Blank()
+                    );
+                    Set(
+                        clockFile,
+                        Blank()
+                    );
+                    Set(
+                        clockType,
+                        ""
+                    )
+                  PressedBorderColor: =Self.Fill
+                  PressedColor: =Self.Fill
+                  PressedFill: =Self.Color
+                  Start: =showSuccess
+                  X: =492
+                  Y: =288
+            - TerminatorVoice:
+                Control: Audio@2.3.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Fill: =RGBA(56, 96, 178, 1)
+                  Media: |-
+                    =Switch(
+                        scanResult,
+                        "warning-out-early",
+                        '[terminator]Are y......arly.',
+                        "warning-out-late",
+                        '[terminator]Go ho......late.',
+                        "warning-in-late",
+                        '[terminator]Traff...... huh_',
+                        "error-in-clockedin",
+                        '[terminator]You a......iasm.',
+                        "error-in-clockedout",
+                        '[terminator]You a......that_',
+                        "error-out-clockedout",
+                        '[terminator]You a......that_',
+                        Blank(),
+                        '[terminator]You a......time.',
+                        "",
+                        '[terminator]You a......time.',
+                        "in-ontime",
+                        '[terminator]You a......time.',
+                        "error-out-notclockedin",
+                        '[terminator]You h......irst_',
+                        "warning-out-justclockedin",
+                        '[terminator]You j...... you.',
+                        "out-ontime",
+                        '[terminator]You''l......back.',
+                        "warning-in-early",
+                        '[terminator]You''r......time.'
+                    )
+                  OnEnd: =Set(playVoice,false)
+                  Start: =playVoice
+                  X: =224
+                  Y: =348
+      - ClockinatorTitle:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Font: =Font.'Lato Black'
+            Height: =52
+            Italic: =true
+            PaddingBottom: =0
+            PaddingLeft: =0
+            PaddingRight: =0
+            PaddingTop: =0
+            Size: =40
+            Text: ="CLOCKINATOR"
+            VerticalAlign: '=VerticalAlign.Bottom    '
+            Width: =364
+            X: =110
+            Y: =31
+      - ClockinatorLogo:
+          Control: Image@2.2.3
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Image: =Designer
+            X: =7
+      - ClockIn:
+          Control: BarcodeReader@1.0.25
+          Properties:
+            BarcodeType: ='BarcodeReader.BarcodeType'.QRCode
+            FontSize: =If(Value(Text(Now(),"hh"))<11,60,20)
+            Height: =If(Value(Text(Now(),"hh"))<11,App.Height-200,60)
+            OnScan: |-
+              =Set(
+                  cameraVisible,
+                  true
+              );
+              Set(
+                  clockUser,
+                  LookUp(
+                      Users,
+                      User = GUID(First(ClockIn.Barcodes).Value)
+                  )
+              );
+              Set(
+                  clockEmployee,
+                  LookUp(
+                      Employees,
+                      Employee = clockUser.'Employee (case_Employee)'.Employee
+                  )
+              );
+              If(
+                  Not(IsBlank(clockEmployee.'Current Year ESY File')),
+                  Set(
+                      clockFile,
+                      LookUp(
+                          'Employee Files',
+                          'Employee File' = clockEmployee.'Current Year ESY File'.'Employee File'
+                      )
+                  ),
+                  Set(
+                      clockFile,
+                      LookUp(
+                          'Employee Files',
+                          'Employee File' = clockEmployee.'Current Employee File'.'Employee File'
+                      )
+                  )
+              );
+              Set(
+                  clockType,
+                  "in"
+              );
+              Set(
+                  clockTime,
+                  Time(
+                      Hour(Now()),
+                      Minute(Now()),
+                      0
+                  )
+              );
+              ClearCollect(
+                  todaysClocks,
+                  Filter(
+                      Clocks,
+                      'Owning User'.User = clockUser.User,
+                      'Date and Time' >= DateValue(Month(Now()) & "/" & Day(Now()) & "/" & Year(Now())),
+                      'Date and Time' < DateAdd(
+                          DateValue(Month(Now()) & "/" & Day(Now()) & "/" & Year(Now())),
+                          1,
+                          TimeUnit.Days
+                      )
+                  )
+              );
+              If(
+                  CountRows(
+                      Filter(
+                          todaysClocks,
+                          Type = 'Type (Clocks)'.Out
+                      )
+                  ) > 0,
+                  Set(
+                      scanResult,
+                      "error-in-clockedout"
+                  ),
+                  CountRows(
+                      Filter(
+                          todaysClocks,
+                          Type = 'Type (Clocks)'.In
+                      )
+                  ) > 0,
+                  Set(
+                      scanResult,
+                      "error-in-clockedin"
+                  ),
+                  DateDiff(
+                      TimeValue(clockUser.'ESY Start Time'),
+                      Time(
+                          Hour(Now()),
+                          Minute(Now()),
+                          0
+                      ),
+                      TimeUnit.Minutes
+                  ) > 7.5,
+                  Set(
+                      scanResult,
+                      "warning-in-late"
+                  ),
+                  DateDiff(
+                      Time(
+                          Hour(Now()),
+                          Minute(Now()),
+                          0
+                      ),
+                      TimeValue(clockUser.'ESY Start Time'),
+                      TimeUnit.Minutes
+                  ) > 7.5,
+                  Set(
+                      scanResult,
+                      "warning-in-early"
+                  ),
+                  Set(
+                      scanResult,
+                      "in-ontime"
+                  )
+              );
+              Set(playVoice,true)
+            PreferFrontCamera: =true
+            ScanningMode: ='BarcodeReader.ScanningMode'.AutomaticallyScan
+            Text: =If(Value(Text(Now(),"hh"))<11,"Clock In","Actually, Clock In")
+            Width: =If(Value(Text(Now(),"hh"))<11,App.Width-40,400)
+            X: =App.Width/2-Self.Width/2
+            Y: =If(Value(Text(Now(),"hh"))<11,100,App.Height-Self.Height-20)
+      - ClockOut:
+          Control: BarcodeReader@1.0.25
+          Properties:
+            BarcodeType: ='BarcodeReader.BarcodeType'.QRCode
+            FillColor: =RGBA(246, 88, 16, 1)
+            FontSize: =If(Value(Text(Now(),"hh"))<11,20,60)
+            Height: =If(Value(Text(Now(),"hh"))<11,60,App.Height-200)
+            HoverFillColor: =RGBA(221, 79, 14, 1)
+            OnScan: |-
+              =Set(
+                  cameraVisible,
+                  true
+              );
+              Set(
+                  clockUser,
+                  LookUp(
+                      Users,
+                      User = GUID(First(ClockOut.Barcodes).Value)
+                  )
+              );
+              Set(
+                  clockEmployee,
+                  LookUp(
+                      Employees,
+                      Employee = clockUser.'Employee (case_Employee)'.Employee
+                  )
+              );
+              If(
+                  Not(IsBlank(clockEmployee.'Current Year ESY File')),
+                  Set(
+                      clockFile,
+                      LookUp(
+                          'Employee Files',
+                          'Employee File' = clockEmployee.'Current Year ESY File'.'Employee File'
+                      )
+                  ),
+                  Set(
+                      clockFile,
+                      LookUp(
+                          'Employee Files',
+                          'Employee File' = clockEmployee.'Current Employee File'.'Employee File'
+                      )
+                  )
+              );
+              Set(
+                  clockType,
+                  "out"
+              );
+              Set(
+                  clockTime,
+                  Time(
+                      Hour(Now()),
+                      Minute(Now()),
+                      0
+                  )
+              );
+              ClearCollect(
+                  todaysClocks,
+                  Filter(
+                      Clocks,
+                      'Owning User'.User = clockUser.User,
+                      'Date and Time' >= DateValue(Month(Now()) & "/" & Day(Now()) & "/" & Year(Now())),
+                      'Date and Time' < DateAdd(
+                          DateValue(Month(Now()) & "/" & Day(Now()) & "/" & Year(Now())),
+                          1,
+                          TimeUnit.Days
+                      )
+                  )
+              );
+              If(
+                  CountRows(
+                      Filter(
+                          todaysClocks,
+                          Type = 'Type (Clocks)'.In
+                      )
+                  ) = 0,// If the user is not clocked in at all today.
+                  Set(
+                      scanResult,
+                      "error-out-notclockedin"
+                  ),
+                  CountRows(// If the user has already clocked out today.
+                      Filter(
+                          todaysClocks,
+                          Type = 'Type (Clocks)'.Out
+                      )
+                  ) > 0,
+                  Set(
+                      scanResult,
+                      "error-out-clockedout"
+                  ),
+                  DateDiff(
+                      TimeValue(
+                          LookUp(
+                              todaysClocks,
+                              Type = 'Type (Clocks)'.In
+                          ).'Date and Time'
+                      ),
+                      clockTime,
+                      TimeUnit.Minutes
+                  ) < 60,
+                  Set(
+                      scanResult,
+                      "warning-out-justclockedin"
+                  ),
+                  DateDiff(// If the user is clocking out more than 7.5 min early
+                      clockTime,
+                      TimeValue(clockUser.'ESY End Time'),
+                      TimeUnit.Minutes
+                  ) > 7.5,
+                  Set(
+                      scanResult,
+                      "warning-out-early"
+                  ),
+                  And(// If the user is clocking out more than 7.5 min late
+                      Abs(
+                          DateDiff(
+                              TimeValue(clockUser.'ESY End Time'),
+                              clockTime,
+                              TimeUnit.Minutes
+                          )
+                      ) > 7.5,
+                      clockTime > TimeValue(clockUser.'ESY End Time')
+                  ),
+                  Set(
+                      scanResult,
+                      "warning-out-late"
+                  ),
+                  Set(scanResult,"out-ontime")
+              );
+              Set(playVoice,true)
+            PreferFrontCamera: =true
+            ScanningMode: ='BarcodeReader.ScanningMode'.AutomaticallyScan
+            Text: =If(Value(Text(Now(),"hh"))<11,"Actually, Clock Out","Clock Out")
+            Width: =If(Value(Text(Now(),"hh"))<11,400,App.Width-40)
+            X: =App.Width/2-Self.Width/2
+            Y: =If(Value(Text(Now(),"hh"))<11,App.Height-Self.Height-20,100)
+      - ClockinatorTime:
+          Control: Label@2.5.1
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Font: =Font.'Lato Black'
+            Height: =100
+            Italic: =true
+            PaddingBottom: =0
+            PaddingLeft: =0
+            PaddingRight: =0
+            PaddingTop: =0
+            Size: =16
+            Text: ="for "&Text(trueNow,DateTimeFormat.LongDateTime)
+            VerticalAlign: '=VerticalAlign.Middle    '
+            Width: =274
+            X: =474
+      - ConfirmBackground:
+          Control: Rectangle@2.3.0
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Fill: =RGBA(255, 255, 255, 1)
+            Height: =App.Height-Self.Y
+            Visible: =Not(IsBlank(clockUser))
+            Width: =App.Width
+            Y: =99
+      - ConfirmationDialog:
+          Control: GroupContainer@1.5.0
+          Variant: ManualLayout
+          Properties:
+            Fill: =RGBA(255, 255, 255, 1)
+            Height: =App.Height-Self.Y
+            Visible: |-
+              =Not(IsBlank(clockUser))
+              //true
+            Width: =App.Width
+            Y: =98
+          Children:
+            - WrongButton:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderColor: =ColorFade(Self.Fill, -15%)
+                  Color: =RGBA(255, 255, 255, 1)
+                  DisabledBorderColor: =RGBA(166, 166, 166, 1)
+                  Fill: =RGBA(255, 0, 0, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Bold
+                  Height: =100
+                  HoverBorderColor: =ColorFade(Self.BorderColor, 20%)
+                  HoverColor: =RGBA(255, 255, 255, 1)
+                  HoverFill: =ColorFade(RGBA(56, 96, 178, 1), -20%)
+                  OnSelect: |-
+                    =Set(
+                        clockUser,
+                        Blank()
+                    );
+                    Set(
+                        clockEmployee,
+                        Blank()
+                    );
+                    Set(
+                        clockFile,
+                        Blank()
+                    );
+                    Clear(todaysClocks);
+                    Set(testMode,false);
+                    Set(scanResult,Blank());
+                    Set(clockType,Blank());
+                  PressedBorderColor: =Self.Fill
+                  PressedColor: =Self.Fill
+                  PressedFill: =Self.Color
+                  Size: =26
+                  Text: =If("error" in scanResult,"Understood, cancel.","No, that's wrong.")
+                  Visible: =Not(showSuccess)
+                  Width: =300
+                  X: =App.Width-Self.Width-70
+                  Y: =768
+            - CorrectButton:
+                Control: Classic/Button@2.2.0
+                Properties:
+                  BorderColor: =ColorFade(Self.Fill, -15%)
+                  Color: =RGBA(255, 255, 255, 1)
+                  DisabledBorderColor: =RGBA(166, 166, 166, 1)
+                  DisplayMode: =If("error" in scanResult,DisplayMode.Disabled,DisplayMode.Edit)
+                  Fill: =RGBA(54, 176, 75, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Bold
+                  Height: =100
+                  HoverBorderColor: =ColorFade(Self.BorderColor, 20%)
+                  HoverColor: =RGBA(255, 255, 255, 1)
+                  HoverFill: =ColorFade(RGBA(56, 96, 178, 1), -20%)
+                  OnSelect: |-
+                    =Set(newClock,Patch(
+                        Clocks,
+                        Defaults(Clocks),
+                        {
+                            Owner:clockUser,
+                            'Employee File': clockFile,
+                            Year:clockFile.Year,
+                            Name:clockEmployee.Name&" Clock-"&Proper(clockType)&" "&Text(Now(),DateTimeFormat.ShortDateTime)
+                        },
+                        If(
+                            clockType = "in",
+                            {Type: 'Type (Clocks)'.In},
+                            {Type: 'Type (Clocks)'.Out}
+                        ),
+                        If(
+                            Or(scanResult="warning-in-early",scanResult="in-ontime"),{'Date and Time':Date(Year(Now()), Month(Now()), Day(Now())) + TimeValue(clockUser.'ESY Start Time')},
+                            Or(scanResult="warning-in-late",scanResult="out-justclockedin",scanResult="out-early"),{'Date and Time':trueNow},
+                            Or(scanResult="out-ontime",scanResult="out-late"),{'Date and Time':Date(Year(Now()), Month(Now()), Day(Now())) + TimeValue(clockUser.'ESY End Time')}
+                        )
+                    ));
+                    Set(showSuccess,true);
+                    Clear(todaysClocks);
+                    Set(testMode,false);
+                    Set(scanResult,Blank());
+                    Set(clockType,Blank());
+                  PressedBorderColor: =Self.Fill
+                  PressedColor: =Self.Fill
+                  PressedFill: =Self.Color
+                  Size: =26
+                  Text: ="Yes, that's correct."
+                  Visible: =Not(showSuccess)
+                  Width: =300
+                  X: =70
+                  Y: =768
+            - HiThere:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Font: =Font.'Open Sans'
+                  Size: =20
+                  Text: '="Hi there," '
+                  Visible: =Not(showSuccess)
+                  Width: =119
+                  X: =118
+                  Y: =315
+            - FirstnameLastname:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Bold
+                  Italic: =true
+                  Size: =20
+                  Text: =clockEmployee.'First Name'&" "&clockEmployee.'Last Name'
+                  Visible: =Not(showSuccess)
+                  Width: =413
+                  X: =237
+                  Y: =315
+            - ClockTypeLabel:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Font: =Font.'Open Sans'
+                  Size: =20
+                  Text: ="You are clocking"
+                  Visible: =Not(showSuccess)
+                  Width: =222
+                  X: =118
+                  Y: =355
+            - ClockTypeValue:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Bold
+                  Italic: =true
+                  Size: =20
+                  Text: =Upper(clockType)
+                  Visible: =Not(showSuccess)
+                  Width: =310
+                  X: =340
+                  Y: =355
+            - AtLabel:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Font: =Font.'Open Sans'
+                  Size: =20
+                  Text: ="At:"
+                  Visible: =Not(showSuccess)
+                  Width: =47
+                  X: =118
+                  Y: =395
+            - AtTime:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Bold
+                  Italic: =true
+                  Size: =20
+                  Text: =If(testMode,Text(Now(),DateTimeFormat.LongDateTime),Text(trueNow,DateTimeFormat.LongDateTime))
+                  Visible: =Not(showSuccess)
+                  Width: =485
+                  X: =165
+                  Y: =395
+            - ThankYou:
+                Control: Label@2.5.1
+                Properties:
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Bold
+                  Height: =173
+                  Italic: =true
+                  Size: =20
+                  Text: |-
+                    ="Thank you, "&clockUser.'First Name'&"!
+
+                    You can see a summary of your clocks in EasierESY"
+                  Visible: =showSuccess
+                  Width: =331
+                  X: =Parent.Width/2-Self.Width/2
+                  Y: =Parent.Height/2-Self.Height/2-80
+      - ErrorDialog:
+          Control: GroupContainer@1.5.0
+          Variant: ManualLayout
+          Properties:
+            Fill: =RGBA(253, 222, 207, 1)
+            Height: =115
+            Visible: =And(Not(IsBlank(scanResult)),Not(scanResult="in-ontime"),Not(scanResult="out-ontime"))
+            Width: =App.Width
+            Y: =711
+          Children:
+            - DialogText:
+                Control: Label@2.5.1
+                Properties:
+                  Align: =Align.Center
+                  BorderColor: =RGBA(0, 18, 107, 1)
+                  Font: =Font.'Open Sans'
+                  FontWeight: =FontWeight.Semibold
+                  Height: =Parent.Height
+                  PaddingLeft: =25
+                  PaddingRight: =25
+                  Size: =20
+                  Text: |-
+                    =Switch(
+                        scanResult,
+                        "error-in-clockedout",
+                        "You are clocked out for the day as of " & Text(
+                            LookUp(
+                                todaysClocks,
+                                Type = 'Type (Clocks)'.Out,
+                                'Date and Time'
+                            ),
+                            DateTimeFormat.ShortTime
+                        ) & ". If there is an error, see the front desk or call CASE I.T.
+                        (224) 588-4008.",
+                        "error-in-clockedin",
+                        "You are already clocked in for the day as of " & Text(
+                            LookUp(
+                                todaysClocks,
+                                Type = 'Type (Clocks)'.In,
+                                'Date and Time'
+                            ),
+                            DateTimeFormat.ShortTime
+                        ) & ". 
+                    If there is an error, see the front desk or call CASE I.T.
+                    (224) 588-4008.",
+                        "warning-in-late",
+                        "FYI, after 7.5 minutes past the start of the day, timesheets will reflect exact clock times.",
+                        "warning-in-early",
+                        "FYI, timesheets will reflect your contract start time. If you have a special arrangement, speak with a CASE administrator.",
+                        "error-out-notclockedin",
+                        "You are not clocked in yet.",
+                        "error-out-clockedout",
+                        "You are already clocked out for the day as of " & Text(
+                            LookUp(
+                                todaysClocks,
+                                Type = 'Type (Clocks)'.Out,
+                                'Date and Time'
+                            ),
+                            DateTimeFormat.ShortTime
+                        ) & ". If there is an error, see the front desk or call CASE I.T.
+                        (224) 588-4008.",
+                        "warning-out-justclockedin",
+                        "You just clocked in " & DateDiff(
+                            TimeValue(
+                                LookUp(
+                                    todaysClocks,
+                                    Type = 'Type (Clocks)'.In,
+                                    'Date and Time'
+                                )
+                            ),
+                            TimeValue(Now()),
+                            TimeUnit.Minutes
+                        ) & " minutes ago. Are you sure?",
+                        "warning-out-early",
+                        "There are still "&DateDiff(TimeValue(Now()),TimeValue(clockUser.'ESY End Time'),TimeUnit.Minutes)&" minutes remaining of the day.
+                        Are you sure?",
+                        "warning-out-late",
+                        "FYI, timesheets will reflect your contract end time. If you have a special arrangement, speak with a CASE administrator."
+                    )
+                  Width: =Parent.Width
+      - ClockInAsJeff:
+          Control: Classic/Button@2.2.0
+          Group: Debug
+          Properties:
+            BorderColor: =ColorFade(Self.Fill, -15%)
+            Color: =RGBA(255, 255, 255, 1)
+            DisabledBorderColor: =RGBA(166, 166, 166, 1)
+            Fill: =RGBA(56, 96, 178, 1)
+            Font: =Font.'Open Sans'
+            HoverBorderColor: =ColorFade(Self.BorderColor, 20%)
+            HoverColor: =RGBA(255, 255, 255, 1)
+            HoverFill: =ColorFade(RGBA(56, 96, 178, 1), -20%)
+            OnSelect: |-
+              =Set(
+                  testMode,
+                  true
+              );
+              Set(
+                  showSuccess,
+                  false
+              );
+              Set(
+                  clockUser,
+                  LookUp(
+                      Users,
+                      'Full Name' = "Zimmerman, Jeff"
+                  )
+              );
+              Set(
+                  clockEmployee,
+                  LookUp(
+                      Employees,
+                      Employee = clockUser.'Employee (case_Employee)'.Employee
+                  )
+              );
+              If(
+                  Not(IsBlank(clockEmployee.'Current Year ESY File')),
+                  Set(
+                      clockFile,
+                      LookUp(
+                          'Employee Files',
+                          'Employee File' = clockEmployee.'Current Year ESY File'.'Employee File'
+                      )
+                  ),
+                  Set(
+                      clockFile,
+                      LookUp(
+                          'Employee Files',
+                          'Employee File' = clockEmployee.'Current Employee File'.'Employee File'
+                      )
+                  )
+              );
+              Set(
+                  clockType,
+                  "in"
+              );
+              ClearCollect(
+                  todaysClocks,
+                  Filter(
+                      Clocks,
+                      'Owning User'.User = clockUser.User,
+                      'Date and Time' >= DateValue(Month(Now()) & "/" & Day(Now()) & "/" & Year(Now())),
+                      'Date and Time' < DateAdd(
+                          DateValue(Month(Now()) & "/" & Day(Now()) & "/" & Year(Now())),
+                          1,
+                          TimeUnit.Days
+                      )
+                  )
+              );
+              If(
+                  CountRows(
+                      Filter(
+                          todaysClocks,
+                          Type = 'Type (Clocks)'.Out
+                      )
+                  ) > 0,
+                  Set(
+                      scanResult,
+                      "error-in-clockedout"
+                  ),
+                  CountRows(
+                      Filter(
+                          todaysClocks,
+                          Type = 'Type (Clocks)'.In
+                      )
+                  ) > 0,
+                  Set(
+                      scanResult,
+                      "error-in-clockedin"
+                  ),
+                  DateDiff(
+                      TimeValue(clockUser.'ESY Start Time'),
+                      Time(
+                          Hour(Now()),
+                          Minute(Now()),
+                          0
+                      ),
+                      TimeUnit.Minutes
+                  ) > 7.5,
+                  Set(
+                      scanResult,
+                      "warning-in-late"
+                  ),
+                  DateDiff(
+                      Time(
+                          Hour(Now()),
+                          Minute(Now()),
+                          0
+                      ),
+                      TimeValue(clockUser.'ESY Start Time'),
+                      TimeUnit.Minutes
+                  ) > 7.5,
+                  Set(
+                      scanResult,
+                      "warning-in-early"
+                  ),
+                  Set(
+                      scanResult,
+                      "in-ontime"
+                  )
+              );
+              Set(playVoice,true)
+            PressedBorderColor: =Self.Fill
+            PressedColor: =Self.Fill
+            PressedFill: =Self.Color
+            Text: ="Clock in as Jeff"
+            Visible: =false
+            X: =564
+            Y: =12
+      - ClockTable:
+          Control: DataTable@1.0.3
+          Group: Debug
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Font: =Font.'Open Sans'
+            HeadingColor: =RGBA(255, 255, 255, 1)
+            HeadingFill: =RGBA(56, 96, 178, 1)
+            HeadingFont: =Font.'Open Sans'
+            Height: =494
+            HoverFill: =RGBA(186, 202, 226, .2)
+            Items: =todaysClocks
+            SelectedFill: =RGBA(56, 96, 178, .2)
+            Visible: =false
+            Width: =768
+            Y: =100
+          Children:
+            - case_name_Column1:
+                Control: DataTableColumn@1.0.1
+                Variant: Textual
+                IsLocked: true
+                Properties:
+                  FieldDisplayName: ="case_name"
+                  FieldName: ="case_name"
+                  Order: =1
+                  Text: =ThisItem.Name
+      - CurrentscanResult:
+          Control: Label@2.5.1
+          Group: Debug
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            Font: =Font.'Open Sans'
+            Text: =scanResult
+            Visible: =false
+            X: =80
+            Y: =300
+      - ClockOutAsJeff:
+          Control: Classic/Button@2.2.0
+          Group: Debug
+          Properties:
+            BorderColor: =ColorFade(Self.Fill, -15%)
+            Color: =RGBA(255, 255, 255, 1)
+            DisabledBorderColor: =RGBA(166, 166, 166, 1)
+            Fill: =RGBA(56, 96, 178, 1)
+            Font: =Font.'Open Sans'
+            Height: =42
+            HoverBorderColor: =ColorFade(Self.BorderColor, 20%)
+            HoverColor: =RGBA(255, 255, 255, 1)
+            HoverFill: =ColorFade(RGBA(56, 96, 178, 1), -20%)
+            OnSelect: |-
+              =Set(
+                  testMode,
+                  true
+              );
+              Set(
+                  showSuccess,
+                  false
+              );
+              Set(
+                  clockUser,
+                  LookUp(
+                      Users,
+                      'Full Name' = "Zimmerman, Jeff"
+                  )
+              );
+              Set(
+                  clockEmployee,
+                  LookUp(
+                      Employees,
+                      Employee = clockUser.'Employee (case_Employee)'.Employee
+                  )
+              );
+              If(
+                  Not(IsBlank(clockEmployee.'Current Year ESY File')),
+                  Set(
+                      clockFile,
+                      LookUp(
+                          'Employee Files',
+                          'Employee File' = clockEmployee.'Current Year ESY File'.'Employee File'
+                      )
+                  ),
+                  Set(
+                      clockFile,
+                      LookUp(
+                          'Employee Files',
+                          'Employee File' = clockEmployee.'Current Employee File'.'Employee File'
+                      )
+                  )
+              );
+              Set(
+                  clockType,
+                  "out"
+              );
+              Set(
+                  clockTime,
+                  Time(
+                      Hour(Now()),
+                      Minute(Now()),
+                      0
+                  )
+              );
+              ClearCollect(
+                  todaysClocks,
+                  Filter(
+                      Clocks,
+                      'Owning User'.User = clockUser.User,
+                      'Date and Time' >= DateValue(Month(Now()) & "/" & Day(Now()) & "/" & Year(Now())),
+                      'Date and Time' < DateAdd(
+                          DateValue(Month(Now()) & "/" & Day(Now()) & "/" & Year(Now())),
+                          1,
+                          TimeUnit.Days
+                      )
+                  )
+              );
+              If(
+                  CountRows(
+                      Filter(
+                          todaysClocks,
+                          Type = 'Type (Clocks)'.In
+                      )
+                  ) = 0,// If the user is not clocked in at all today.
+                  Set(
+                      scanResult,
+                      "error-out-notclockedin"
+                  ),
+                  CountRows(// If the user has already clocked out today.
+                      Filter(
+                          todaysClocks,
+                          Type = 'Type (Clocks)'.Out
+                      )
+                  ) > 0,
+                  Set(
+                      scanResult,
+                      "error-out-clockedout"
+                  ),
+                  DateDiff(
+                      TimeValue(
+                          LookUp(
+                              todaysClocks,
+                              Type = 'Type (Clocks)'.In
+                          ).'Date and Time'
+                      ),
+                      clockTime,
+                      TimeUnit.Minutes
+                  ) < 60,
+                  Set(
+                      scanResult,
+                      "warning-out-justclockedin"
+                  ),
+                  DateDiff(// If the user is clocking out more than 7.5 min early
+                      clockTime,
+                      TimeValue(clockUser.'ESY End Time'),
+                      TimeUnit.Minutes
+                  ) > 7.5,
+                  Set(
+                      scanResult,
+                      "warning-out-early"
+                  ),
+                  And(// If the user is clocking out more than 7.5 min late
+                      Abs(
+                          DateDiff(
+                              TimeValue(clockUser.'ESY End Time'),
+                              clockTime,
+                              TimeUnit.Minutes
+                          )
+                      ) > 7.5,
+                      clockTime > TimeValue(clockUser.'ESY End Time')
+                  ),
+                  Set(
+                      scanResult,
+                      "warning-out-late"
+                  ),
+                  Set(scanResult,"out-ontime")
+              );
+              Set(playVoice,true)
+            PressedBorderColor: =Self.Fill
+            PressedColor: =Self.Fill
+            PressedFill: =Self.Color
+            Text: ="Clock out as Jeff"
+            Visible: =false
+            Width: =184
+            X: =564
+            Y: =56
+      - WarningPicker:
+          Control: Classic/DropDown@2.3.1
+          Group: Debug
+          Properties:
+            BorderColor: =RGBA(0, 18, 107, 1)
+            ChevronBackground: =RGBA(56, 96, 178, 1)
+            ChevronFill: =RGBA(255, 255, 255, 1)
+            ChevronHoverBackground: =ColorFade(RGBA(56, 96, 178, 1), -20%)
+            ChevronHoverFill: =RGBA(255, 255, 255, 1)
+            Font: =Font.'Open Sans'
+            HoverFill: =RGBA(186, 202, 226, 1)
+            Items: =["in-ontime","out-ontime","error-in-clockedout","error-in-clockedin","warning-in-late","warning-in-early","error-out-notclockedin","error-out-clockedout","warning-out-justclockedin","warning-out-early","warning-out-late"]
+            Items.Value: =Value
+            OnChange: |-
+              =Set(
+                  scanResult,
+                  Self.SelectedText.Value
+              );
+              Set(
+                  playVoice,
+                  true
+              )
+            PressedColor: =RGBA(255, 255, 255, 1)
+            PressedFill: =RGBA(0, 18, 107, 1)
+            SelectionColor: =RGBA(255, 255, 255, 1)
+            SelectionFill: =RGBA(56, 96, 178, 1)
+            Visible: =false
+            Width: =184
+            X: =564
+            Y: =100

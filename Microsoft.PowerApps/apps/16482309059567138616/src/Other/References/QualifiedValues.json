@@ -1,0 +1,67 @@
+{
+  "QualifiedValues": [
+    {
+      "Kind": "default.cds_systemuser_forms",
+      "Namespace": "Users (Forms)",
+      "Values": {
+        "Application User": "d26924ef-4d80-46f7-ab1d-e6ae80a54ce8",
+        "CIS Service Provider": "943f9087-302c-43bb-b474-2dc73e13cd1e",
+        "Email Signature Component": "065bb684-5db8-ed11-83fe-00224808dc90",
+        "ESY Staff": "d74074bd-6fc2-ec11-983e-000d3a5c9e9a",
+        "Information": "094fb08a-77bb-49e0-b7ea-8dbddfd01294",
+        "IST Service Provider": "07ef3618-f69d-42ec-98c8-a42fd152b884",
+        "RS Service Provider": "ab80fc9b-2ee5-e911-a831-000d3a3150b6",
+        "Service Provider": "b1bd88cc-3477-4b2d-ac5c-f4fb6df0dd8a",
+        "User": "c2cd9e55-d4b4-4b55-9951-16ead79643e5",
+        "User form – Business": "c2413504-7eb2-4c59-a087-95d819866114",
+        "User Hierarchy Tile Form": "c68d6c09-d7a7-4959-8d0f-44b8cff9b452"
+      }
+    },
+    {
+      "Kind": "default.cds_case_employee_forms",
+      "Namespace": "Employees (Forms)",
+      "Values": {
+        "Editable email addresses": "d9d2b2c1-39db-ee11-904d-00224808dbea",
+        "Information": "6dfc3a53-4509-46d9-9d48-9eb42d7f6512",
+        "TenureModifiers": "4bbbbf9c-60a8-eb11-b1ac-000d3a32be6a"
+      }
+    },
+    {
+      "Kind": "default.cds_case_employeefile_forms",
+      "Namespace": "Employee Files (Forms)",
+      "Values": {
+        " quick create form": "d5193bd3-692e-ea11-a810-000d3a3b7d88",
+        "ESY Information": "eedc8a5a-f59d-ee11-be37-00224808dc90",
+        "Information": "559b64bd-a252-4301-bbed-94590323f265",
+        "InternshipStartDate": "c2177dd2-4004-ec11-94ef-000d3a5bb0d1",
+        "MentorField": "135fca58-fcac-eb11-8236-000d3a5b09ed"
+      }
+    },
+    {
+      "Kind": "default.cds_case_clock_forms",
+      "Namespace": "Clocks (Forms)",
+      "Values": {
+        "Information": "4fe971f3-0282-47d5-9781-bd795dc7b57b"
+      }
+    },
+    {
+      "Kind": "default.cds_case_year_forms",
+      "Namespace": "Years (Forms)",
+      "Values": {
+        "CIS Information": "8bd87274-f4d3-4dec-9f86-4c2dc45cb77f",
+        "ESY Year main form": "8bcc6f2a-8684-ec11-8d21-000d3a5c2a69",
+        "Information": "d836c501-f7ec-41c4-af56-3e4385c1d00e",
+        "IST Information": "cf1b7c85-d2be-e911-a83a-000d3a315cfc",
+        "Year Status": "7a595fd4-189c-4b3a-b681-8810a65bd5a8"
+      }
+    },
+    {
+      "Kind": "default.cds_case_esyday_forms",
+      "Namespace": "ESY Days (Forms)",
+      "Values": {
+        "ESY Day quick create form": "78f07803-8b84-ec11-8d21-000d3a5c2a69",
+        "Information": "144cc6cd-afb7-4247-81e2-8aa425121467"
+      }
+    }
+  ]
+}
